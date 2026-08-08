@@ -1,0 +1,104 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date         : Mon Aug  3 23:13:47 2026
+| Host         : trungp1412 running 64-bit Red Hat Enterprise Linux 10.2 (Coughlan)"
+RELEASE_TYPE=stable
+| Command      : report_datasheet -file /home/trungpham/PROJECT/US/chipyard/RISC-V-Demo/fpga/generated-src/chipyard.fpga.arty100t.Arty100TwoDDRHarness.MyRocketArty32TConfig/obj/report/datasheet.txt
+| Design       : Arty100TwoDDRHarness
+| Device       : 7a100t-csg324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Physopt postRoute
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Data Sheet Report
+
+Input Ports Setup/Hold
+
+----------+----------------+---------+-------+---------------+---------+---------------+---------+------------------------+
+Reference | Input          | IO Reg  | Delay |     Setup(ns) | Process |      Hold(ns) | Process | Internal               |
+Clock     | Port           | Type    | Type  | to Clk (Edge) | Corner  | to Clk (Edge) | Corner  | Clock                  |
+----------+----------------+---------+-------+---------------+---------+---------------+---------+------------------------+
+JTCK      | jtag_jtag_TDI  | FDRE    | -     |     1.589 (r) | FAST    |     0.851 (r) | SLOW    |                        |
+JTCK      | jtag_jtag_TMS  | FDPE    | -     |     1.856 (r) | SLOW    |     0.739 (r) | SLOW    |                        |
+sys_clock | gpio_gpio_0    | SRL16E  | -     |     6.268 (r) | SLOW    |    -2.369 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_1    | SRL16E  | -     |     6.586 (r) | SLOW    |    -2.503 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_2    | SRL16E  | -     |     8.093 (r) | SLOW    |    -3.169 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_3    | SRL16E  | -     |     7.711 (r) | SLOW    |    -2.943 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_4    | SRL16E  | -     |     6.253 (r) | SLOW    |    -2.350 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_5    | SRL16E  | -     |     6.112 (r) | SLOW    |    -2.295 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_6    | SRL16E  | -     |     6.186 (r) | SLOW    |    -2.360 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_7    | SRL16E  | -     |     5.848 (r) | SLOW    |    -2.203 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_8    | SRL16E  | -     |     6.417 (r) | SLOW    |    -2.423 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_9    | SRL16E  | -     |     6.253 (r) | SLOW    |    -2.386 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_10   | SRL16E  | -     |     6.243 (r) | SLOW    |    -2.378 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_11   | SRL16E  | -     |     6.611 (r) | SLOW    |    -2.516 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_12   | SRL16E  | -     |     6.558 (r) | SLOW    |    -2.465 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_13   | SRL16E  | -     |     6.261 (r) | SLOW    |    -2.373 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_14   | SRL16E  | -     |     6.484 (r) | SLOW    |    -2.473 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_15   | SRL16E  | -     |     6.728 (r) | SLOW    |    -2.563 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_16   | SRL16E  | -     |     5.546 (r) | SLOW    |    -1.991 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_17   | SRL16E  | -     |     5.408 (r) | SLOW    |    -1.870 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_18   | SRL16E  | -     |     5.382 (r) | SLOW    |    -1.877 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_19   | SRL16E  | -     |     5.401 (r) | SLOW    |    -1.908 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_20   | SRL16E  | -     |     5.606 (r) | SLOW    |    -1.991 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_21   | SRL16E  | -     |     5.749 (r) | SLOW    |    -2.072 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_22   | SRL16E  | -     |     5.618 (r) | SLOW    |    -1.983 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_23   | SRL16E  | -     |     5.799 (r) | SLOW    |    -2.089 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | reset          | FDCE    | -     |     7.956 (r) | SLOW    |    -2.906 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | sdio_spi_dat_0 | FDRE    | -     |     5.016 (r) | SLOW    |    -1.787 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | uart_rxd       | FDRE    | -     |     9.049 (r) | SLOW    |    -2.374 (r) | FAST    | clk_out1_harnessSysPLL |
+----------+----------------+---------+-------+---------------+---------+---------------+---------+------------------------+
+
+
+Output Ports Clock-to-out
+
+----------+----------------+-----------+-------+----------------+---------+----------------+---------+------------------------+
+Reference | Output         | IO Reg    | Delay | Max Clk (Edge) | Process | Min Clk (Edge) | Process | Internal               |
+Clock     | Port           | Type      | Type  |    to port(ns) | Corner  |    to port(ns) | Corner  | Clock                  |
+----------+----------------+-----------+-------+----------------+---------+----------------+---------+------------------------+
+JTCK      | jtag_jtag_TDO  | FDCE      | -     |     13.932 (f) | SLOW    |      4.281 (f) | FAST    |                        |
+sys_clock | gpio_gpio_0    | FDRE      | -     |      8.576 (r) | SLOW    |      0.228 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_1    | FDRE      | -     |      8.670 (r) | SLOW    |      0.228 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_2    | FDRE      | -     |      9.922 (r) | SLOW    |      0.232 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_3    | FDRE      | -     |     10.781 (r) | SLOW    |      0.232 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_4    | FDRE      | -     |      8.098 (r) | SLOW    |      0.224 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_5    | FDRE      | -     |      8.390 (r) | SLOW    |      0.226 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_6    | FDRE      | -     |      8.121 (r) | SLOW    |      0.226 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_7    | FDRE      | -     |      8.509 (r) | SLOW    |      0.226 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_8    | FDRE      | -     |      8.704 (r) | SLOW    |      0.226 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_9    | FDRE      | -     |      8.572 (r) | SLOW    |      0.226 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_10   | FDRE      | -     |      8.182 (r) | SLOW    |      0.226 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_11   | FDRE      | -     |      8.609 (r) | SLOW    |      0.226 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_12   | FDRE      | -     |      9.109 (r) | SLOW    |      0.226 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_13   | FDRE      | -     |      8.743 (r) | SLOW    |      0.227 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_14   | FDRE      | -     |      9.074 (r) | SLOW    |      0.228 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_15   | FDRE      | -     |      9.096 (r) | SLOW    |      0.227 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_16   | FDRE      | -     |      7.990 (r) | SLOW    |      0.300 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_17   | FDRE      | -     |      8.073 (r) | SLOW    |      0.300 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_18   | FDRE      | -     |      7.546 (r) | SLOW    |      0.300 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_19   | FDRE      | -     |      7.548 (r) | SLOW    |      0.301 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_20   | FDRE      | -     |      7.652 (r) | SLOW    |      0.307 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_21   | FDRE      | -     |      7.887 (r) | SLOW    |      0.301 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_22   | FDRE      | -     |      7.752 (r) | SLOW    |      0.301 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | gpio_gpio_23   | FDRE      | -     |      7.951 (r) | SLOW    |      0.300 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | sdio_spi_clk   | FDRE (IO) | -     |      3.415 (r) | SLOW    |      0.637 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | sdio_spi_cs    | FDRE (IO) | -     |      3.429 (r) | SLOW    |      0.650 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | sdio_spi_dat_3 | FDRE (IO) | -     |      3.396 (r) | SLOW    |      0.618 (r) | FAST    | clk_out1_harnessSysPLL |
+sys_clock | uart_txd       | FDSE (IO) | -     |      3.571 (r) | SLOW    |      0.691 (r) | FAST    | clk_out1_harnessSysPLL |
+----------+----------------+-----------+-------+----------------+---------+----------------+---------+------------------------+
+
+
+Setup between Clocks
+
+----------+-------------+---------------+---------+---------------+---------+---------------+---------+---------------+---------+
+Source    | Destination |  Src:Rise     | Process |  Src:Rise     | Process |  Src:Fall     | Process |  Src:Fall     | Process |
+Clock     | Clock       | Dest:Rise(ns) | Corner  | Dest:Fall(ns) | Corner  | Dest:Rise(ns) | Corner  | Dest:Fall(ns) | Corner  |
+----------+-------------+---------------+---------+---------------+---------+---------------+---------+---------------+---------+
+JTCK      | JTCK        |        10.832 | SLOW    |         3.506 | SLOW    |         8.039 | SLOW    |         3.469 | SLOW    |
+sys_clock | JTCK        |         0.756 | FAST    |               |         |               |         |               |         |
+JTCK      | sys_clock   |        10.184 | SLOW    |               |         |               |         |               |         |
+sys_clock | sys_clock   |        17.165 | SLOW    |               |         |               |         |               |         |
+----------+-------------+---------------+---------+---------------+---------+---------------+---------+---------------+---------+
+
+

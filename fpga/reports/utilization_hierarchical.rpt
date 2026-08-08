@@ -1,0 +1,139 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date         : Thu Jul 30 21:23:40 2026
+| Host         : trungp1412 running 64-bit Red Hat Enterprise Linux 10.2 (Coughlan)"
+RELEASE_TYPE=stable
+| Command      : report_utilization -hierarchical -file /home/trungpham/PROJECT/US/chipyard/RISC-V-Demo/fpga/reports/utilization_hierarchical.rpt
+| Design       : Arty35TwoDDRHarness
+| Device       : xc7a100tcsg324-1
+| Speed File   : -1
+| Design State : Physopt postRoute
+--------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++----------------------------------------+-----------------------------+------------+------------+---------+------+------+--------+--------+------------+
+|                Instance                |            Module           | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++----------------------------------------+-----------------------------+------------+------------+---------+------+------+--------+--------+------------+
+| Arty35TwoDDRHarness                    |                       (top) |      10542 |      10011 |     506 |   25 | 5403 |      5 |      1 |          4 |
+|   (Arty35TwoDDRHarness)                |                       (top) |          0 |          0 |       0 |    0 |   30 |      0 |      0 |          0 |
+|   chiptop0                             |                     ChipTop |      10535 |      10004 |     506 |   25 | 5353 |      5 |      1 |          4 |
+|     system                             |                  DigitalTop |      10532 |      10001 |     506 |   25 | 5347 |      5 |      1 |          4 |
+|       uartClockDomainWrapper           |           ClockSinkDomain_2 |         98 |         86 |      12 |    0 |  109 |      0 |      0 |          0 |
+|         uart_0                         |                      TLUART |         98 |         86 |      12 |    0 |  109 |      0 |      0 |          0 |
+|       bootROMDomainWrapper             |           ClockSinkDomain_1 |        842 |        842 |       0 |    0 |    0 |      0 |      0 |          0 |
+|         bootrom                        |                       TLROM |        842 |        842 |       0 |    0 |    0 |      0 |      0 |          0 |
+|       clint                            |                       CLINT |         60 |         60 |       0 |    0 |  129 |      0 |      0 |          0 |
+|       dtm                              |    DebugTransportModuleJTAG |        112 |        112 |       0 |    0 |  167 |      0 |      0 |          0 |
+|         tapIO_controllerInternal       |           JtagTapController |         87 |         87 |       0 |    0 |   15 |      0 |      0 |          0 |
+|           stateMachine                 |            JtagStateMachine |         81 |         81 |       0 |    0 |    4 |      0 |      0 |          0 |
+|       gpioClockDomainWrapper           |           ClockSinkDomain_3 |        263 |        239 |       0 |   24 |  456 |      0 |      0 |          0 |
+|         gpio_0                         |                      TLGPIO |        263 |        239 |       0 |   24 |  456 |      0 |      0 |          0 |
+|           (gpio_0)                     |                      TLGPIO |         95 |         95 |       0 |    0 |  336 |      0 |      0 |          0 |
+|           intsource                    |     IntSyncCrossingSource_8 |         72 |         72 |       0 |    0 |   24 |      0 |      0 |          0 |
+|             reg_0                      | AsyncResetRegVec_w24_i0_109 |         72 |         72 |       0 |    0 |   24 |      0 |      0 |          0 |
+|       plicDomainWrapper                |             ClockSinkDomain |        462 |        462 |       0 |    0 |  231 |      0 |      0 |          0 |
+|         plic                           |                      TLPLIC |        462 |        462 |       0 |    0 |  231 |      0 |      0 |          0 |
+|           (plic)                       |                      TLPLIC |        208 |        208 |       0 |    0 |  141 |      0 |      0 |          0 |
+|           out_back                     |                    Queue_15 |        254 |        254 |       0 |    0 |   64 |      0 |      0 |          0 |
+|             ram_ext                    |               ram_combMem_5 |        254 |        254 |       0 |    0 |   63 |      0 |      0 |          0 |
+|       spiClockDomainWrapper            |           ClockSinkDomain_4 |        220 |        208 |      12 |    0 |  185 |      0 |      0 |          0 |
+|         spi_0                          |                       TLSPI |        220 |        208 |      12 |    0 |  185 |      0 |      0 |          0 |
+|           (spi_0)                      |                       TLSPI |          7 |          7 |       0 |    0 |   85 |      0 |      0 |          0 |
+|           mac                          |                    SPIMedia |        171 |        171 |       0 |    0 |   82 |      0 |      0 |          0 |
+|             phy                        |                 SPIPhysical |        169 |        169 |       0 |    0 |   75 |      0 |      0 |          0 |
+|       subsystem_cbus                   |              PeripheryBus_1 |       2027 |       1895 |     132 |    0 |  448 |      0 |      0 |          0 |
+|         atomics                        |          TLAtomicAutomata_1 |        231 |        231 |       0 |    0 |  139 |      0 |      0 |          0 |
+|         buffer                         |               TLBuffer_4_64 |        316 |        230 |      86 |    0 |    6 |      0 |      0 |          0 |
+|           bundleIn_0_d_q               |                  Queue_5_69 |         84 |         52 |      32 |    0 |    3 |      0 |      0 |          0 |
+|             ram_ext                    |            ram_combMem_1_72 |         62 |         30 |      32 |    0 |    0 |      0 |      0 |          0 |
+|           x1_a_q                       |                  Queue_4_70 |        234 |        180 |      54 |    0 |    3 |      0 |      0 |          0 |
+|             ram_ext                    |            ram_combMem_8_71 |        230 |        176 |      54 |    0 |    0 |      0 |      0 |          0 |
+|         coupler_to_bootrom             |    TLInterconnectCoupler_13 |         92 |         92 |       0 |    0 |   30 |      0 |      0 |          0 |
+|           fragmenter                   |              TLFragmenter_7 |         92 |         92 |       0 |    0 |   30 |      0 |      0 |          0 |
+|             repeater                   |                  Repeater_7 |         90 |         90 |       0 |    0 |   19 |      0 |      0 |          0 |
+|         coupler_to_clint               |    TLInterconnectCoupler_10 |        143 |        143 |       0 |    0 |   33 |      0 |      0 |          0 |
+|           fragmenter                   |              TLFragmenter_5 |        143 |        143 |       0 |    0 |   33 |      0 |      0 |          0 |
+|             repeater                   |                  Repeater_5 |        139 |        139 |       0 |    0 |   22 |      0 |      0 |          0 |
+|         coupler_to_debug               |    TLInterconnectCoupler_12 |        756 |        756 |       0 |    0 |   32 |      0 |      0 |          0 |
+|           fragmenter                   |              TLFragmenter_6 |        756 |        756 |       0 |    0 |   32 |      0 |      0 |          0 |
+|             repeater                   |                  Repeater_6 |        752 |        752 |       0 |    0 |   21 |      0 |      0 |          0 |
+|         coupler_to_prci_ctrl           |    TLInterconnectCoupler_14 |        230 |        202 |      28 |    0 |  104 |      0 |      0 |          0 |
+|           buffer                       |                  TLBuffer_7 |         59 |         31 |      28 |    0 |    6 |      0 |      0 |          0 |
+|           fixer                        |               TLFIFOFixer_3 |         30 |         30 |       0 |    0 |   66 |      0 |      0 |          0 |
+|           fragmenter                   |              TLFragmenter_8 |        141 |        141 |       0 |    0 |   32 |      0 |      0 |          0 |
+|             repeater                   |                  Repeater_8 |        136 |        136 |       0 |    0 |   19 |      0 |      0 |          0 |
+|         out_xbar                       |                    TLXbar_5 |        140 |        140 |       0 |    0 |   26 |      0 |      0 |          0 |
+|         wrapped_error_device           |          ErrorDeviceWrapper |         87 |         69 |      18 |    0 |   35 |      0 |      0 |          0 |
+|       subsystem_pbus                   |                PeripheryBus |        944 |        804 |     140 |    0 |  280 |      0 |      0 |          0 |
+|         coupler_to_device_named_uart_0 |  TLInterconnectCoupler_5_52 |         72 |         72 |       0 |    0 |   29 |      0 |      0 |          0 |
+|           fragmenter                   |              TLFragmenter_1 |         72 |         72 |       0 |    0 |   29 |      0 |      0 |          0 |
+|             repeater                   |                  Repeater_1 |         70 |         70 |       0 |    0 |   18 |      0 |      0 |          0 |
+|         atomics                        |            TLAtomicAutomata |        195 |        195 |       0 |    0 |  108 |      0 |      0 |          0 |
+|         buffer                         |                  TLBuffer_1 |        258 |        190 |      68 |    0 |    6 |      0 |      0 |          0 |
+|           bundleIn_0_d_q               |                  Queue_1_60 |         70 |         42 |      28 |    0 |    3 |      0 |      0 |          0 |
+|             ram_ext                    |            ram_combMem_0_63 |         69 |         41 |      28 |    0 |    0 |      0 |      0 |          0 |
+|           x1_a_q                       |                    Queue_61 |        188 |        148 |      40 |    0 |    3 |      0 |      0 |          0 |
+|             ram_ext                    |            ram_combMem_6_62 |        186 |        146 |      40 |    0 |    0 |      0 |      0 |          0 |
+|         buffer_1                       |               TLBuffer_1_50 |         94 |         22 |      72 |    0 |    6 |      0 |      0 |          0 |
+|           x1_a_q                       |                       Queue |         58 |         14 |      44 |    0 |    3 |      0 |      0 |          0 |
+|             ram_ext                    |            ram_combMem_6_58 |         57 |         13 |      44 |    0 |    0 |      0 |      0 |          0 |
+|         coupler_to_bootaddressreg      |     TLInterconnectCoupler_4 |         53 |         53 |       0 |    0 |   29 |      0 |      0 |          0 |
+|           fragmenter                   |                TLFragmenter |         53 |         53 |       0 |    0 |   29 |      0 |      0 |          0 |
+|         coupler_to_device_named_gpio_0 |     TLInterconnectCoupler_5 |         90 |         90 |       0 |    0 |   29 |      0 |      0 |          0 |
+|           fragmenter                   |           TLFragmenter_1_55 |         90 |         90 |       0 |    0 |   29 |      0 |      0 |          0 |
+|             repeater                   |               Repeater_1_56 |         86 |         86 |       0 |    0 |   18 |      0 |      0 |          0 |
+|         coupler_to_device_named_spi_0  |  TLInterconnectCoupler_5_51 |        137 |        137 |       0 |    0 |   29 |      0 |      0 |          0 |
+|           fragmenter                   |           TLFragmenter_1_53 |        137 |        137 |       0 |    0 |   29 |      0 |      0 |          0 |
+|             repeater                   |               Repeater_1_54 |        133 |        133 |       0 |    0 |   18 |      0 |      0 |          0 |
+|       tile_prci_domain                 |              TilePRCIDomain |       4818 |       4607 |     210 |    1 | 2246 |      5 |      1 |          4 |
+|         (tile_prci_domain)             |              TilePRCIDomain |        232 |        232 |       0 |    0 |    0 |      0 |      0 |          0 |
+|         buffer                         |                  TLBuffer_4 |        140 |         54 |      86 |    0 |    6 |      0 |      0 |          0 |
+|           bundleIn_0_d_q               |                     Queue_5 |         66 |         34 |      32 |    0 |    3 |      0 |      0 |          0 |
+|             ram_ext                    |               ram_combMem_1 |         66 |         34 |      32 |    0 |    0 |      0 |      0 |          0 |
+|           x1_a_q                       |                     Queue_4 |         74 |         20 |      54 |    0 |    3 |      0 |      0 |          0 |
+|             ram_ext                    |               ram_combMem_8 |         71 |         17 |      54 |    0 |    0 |      0 |      0 |          0 |
+|         buffer_1                       |                 TLBuffer_11 |         89 |          9 |      80 |    0 |    6 |      0 |      0 |          0 |
+|           x1_a_q                       |                    Queue_13 |         54 |          2 |      52 |    0 |    3 |      0 |      0 |          0 |
+|             ram_ext                    |               ram_combMem_7 |         53 |          1 |      52 |    0 |    0 |      0 |      0 |          0 |
+|         tile_reset_domain_tile         |                  RocketTile |       4379 |       4335 |      44 |    0 | 2233 |      5 |      1 |          4 |
+|           frontend                     |                    Frontend |       1251 |       1251 |       0 |    0 |  507 |      1 |      1 |          0 |
+|             (frontend)                 |                    Frontend |        107 |        107 |       0 |    0 |   69 |      0 |      0 |          0 |
+|             (icache)                   |                      ICache |        106 |        106 |       0 |    0 |  108 |      0 |      0 |          0 |
+|             fq                         |                  ShiftQueue |        904 |        904 |       0 |    0 |  330 |      0 |      0 |          0 |
+|             tlb                        |                       TLB_1 |         96 |         96 |       0 |    0 |    0 |      0 |      0 |          0 |
+|               pmp                      |                  PMPChecker |         96 |         96 |       0 |    0 |    0 |      0 |      0 |          0 |
+|           core                         |                      Rocket |       2573 |       2529 |      44 |    0 | 1273 |      0 |      0 |          4 |
+|             (core)                     |                      Rocket |        521 |        521 |       0 |    0 |  438 |      0 |      0 |          0 |
+|             csr                        |                     CSRFile |       1501 |       1501 |       0 |    0 |  669 |      0 |      0 |          0 |
+|             div                        |                      MulDiv |        462 |        462 |       0 |    0 |  116 |      0 |      0 |          4 |
+|             ibuf                       |                        IBuf |         33 |         33 |       0 |    0 |   50 |      0 |      0 |          0 |
+|             rf_ext                     |                  rf_combMem |         59 |         15 |      44 |    0 |    0 |      0 |      0 |          0 |
+|           dcache                       |                      DCache |        533 |        533 |       0 |    0 |  266 |      4 |      0 |          0 |
+|             (dcache)                   |                      DCache |        458 |        458 |       0 |    0 |  266 |      0 |      0 |          0 |
+|             data                       |             DCacheDataArray |         77 |         77 |       0 |    0 |    0 |      4 |      0 |          0 |
+|               data_arrays_0            |               data_arrays_0 |         77 |         77 |       0 |    0 |    0 |      4 |      0 |          0 |
+|                 data_arrays_0_ext      |           data_arrays_0_ext |         77 |         77 |       0 |    0 |    0 |      4 |      0 |          0 |
+|           dtim_adapter                 |         ScratchpadSlavePort |         87 |         87 |       0 |    0 |  117 |      0 |      0 |          0 |
+|           fragmenter_1                 |             TLFragmenter_10 |         40 |         40 |       0 |    0 |   54 |      0 |      0 |          0 |
+|       tlDM                             |               TLDebugModule |        687 |        687 |       0 |    0 | 1083 |      0 |      0 |          0 |
+|         dmInner                        |     TLDebugModuleInnerAsync |        658 |        658 |       0 |    0 |  962 |      0 |      0 |          0 |
+|           (dmInner)                    |          TLDebugModuleInner |        465 |        465 |       0 |    0 |  852 |      0 |      0 |          0 |
+|           dmiXing                      |         TLAsyncCrossingSink |        175 |        175 |       0 |    0 |   96 |      0 |      0 |          0 |
+|             x1_a_sink                  |            AsyncQueueSink_1 |        168 |        168 |       0 |    0 |   45 |      0 |      0 |          0 |
+|               io_deq_bits_deq_bits_reg |        ClockCrossingReg_w55 |        167 |        167 |       0 |    0 |   40 |      0 |      0 |          0 |
+|         dmOuter                        |     TLDebugModuleOuterAsync |         29 |         29 |       0 |    0 |  121 |      0 |      0 |          0 |
+|           asource                      |       TLAsyncCrossingSource |          5 |          5 |       0 |    0 |   96 |      0 |      0 |          0 |
+|             bundleIn_0_d_sink          |              AsyncQueueSink |          5 |          5 |       0 |    0 |   51 |      0 |      0 |          0 |
++----------------------------------------+-----------------------------+------------+------------+---------+------+------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

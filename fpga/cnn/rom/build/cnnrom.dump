@@ -1,0 +1,1143 @@
+
+/home/trungpham/PROJECT/US/chipyard/RISC-V-Demo/fpga/cnn/rom/build/cnnrom.elf:     file format elf32-littleriscv
+
+
+Disassembly of section .text:
+
+00010000 <_prog_start>:
+   10000:	f14022f3          	csrr	t0,mhartid
+   10004:	00029f63          	bnez	t0,10022 <_prog_start+0x22>
+   10008:	00001197          	auipc	gp,0x1
+   1000c:	3d818193          	addi	gp,gp,984 # 113e0 <__global_pointer$>
+   10010:	80004137          	lui	sp,0x80004
+   10014:	ff010113          	addi	sp,sp,-16 # 80003ff0 <__global_pointer$+0x7fff2c10>
+   10018:	00028513          	mv	a0,t0
+   1001c:	00000593          	li	a1,0
+   10020:	2029                	jal	1002a <main>
+   10022:	10500073          	wfi
+   10026:	ffdff06f          	j	10022 <_prog_start+0x22>
+
+0001002a <main>:
+   1002a:	1141                	addi	sp,sp,-16
+   1002c:	c422                	sw	s0,8(sp)
+   1002e:	c226                	sw	s1,4(sp)
+   10030:	640007b7          	lui	a5,0x64000
+   10034:	c606                	sw	ra,12(sp)
+   10036:	4405                	li	s0,1
+   10038:	c780                	sw	s0,8(a5)
+   1003a:	00000517          	auipc	a0,0x0
+   1003e:	28650513          	addi	a0,a0,646 # 102c0 <kprintf+0x17e>
+   10042:	2201                	jal	10142 <kprintf>
+   10044:	640037b7          	lui	a5,0x64003
+   10048:	c380                	sw	s0,0(a5)
+   1004a:	00000797          	auipc	a5,0x0
+   1004e:	38e78793          	addi	a5,a5,910 # 103d8 <cnn_weights>
+   10052:	00001717          	auipc	a4,0x1
+   10056:	aae70713          	addi	a4,a4,-1362 # 10b00 <cnn_sample>
+   1005a:	84be                	mv	s1,a5
+   1005c:	640036b7          	lui	a3,0x64003
+   10060:	4390                	lw	a2,0(a5)
+   10062:	0791                	addi	a5,a5,4
+   10064:	c690                	sw	a2,8(a3)
+   10066:	fee79de3          	bne	a5,a4,10060 <main+0x36>
+   1006a:	4781                	li	a5,0
+   1006c:	64003437          	lui	s0,0x64003
+   10070:	0c800693          	li	a3,200
+   10074:	00f70633          	add	a2,a4,a5
+   10078:	00064603          	lbu	a2,0(a2)
+   1007c:	0785                	addi	a5,a5,1
+   1007e:	c450                	sw	a2,12(s0)
+   10080:	fed79ae3          	bne	a5,a3,10074 <main+0x4a>
+   10084:	484c                	lw	a1,20(s0)
+   10086:	4c10                	lw	a2,24(s0)
+   10088:	00000517          	auipc	a0,0x0
+   1008c:	26450513          	addi	a0,a0,612 # 102ec <kprintf+0x1aa>
+   10090:	284d                	jal	10142 <kprintf>
+   10092:	4789                	li	a5,2
+   10094:	004c5637          	lui	a2,0x4c5
+   10098:	c01c                	sw	a5,0(s0)
+   1009a:	b4060613          	addi	a2,a2,-1216 # 4c4b40 <__global_pointer$+0x4b3760>
+   1009e:	640037b7          	lui	a5,0x64003
+   100a2:	43cc                	lw	a1,4(a5)
+   100a4:	00a5f713          	andi	a4,a1,10
+   100a8:	eb09                	bnez	a4,100ba <main+0x90>
+   100aa:	167d                	addi	a2,a2,-1
+   100ac:	fa7d                	bnez	a2,100a2 <main+0x78>
+   100ae:	00000517          	auipc	a0,0x0
+   100b2:	25e50513          	addi	a0,a0,606 # 1030c <kprintf+0x1ca>
+   100b6:	2071                	jal	10142 <kprintf>
+   100b8:	a001                	j	100b8 <main+0x8e>
+   100ba:	0085f713          	andi	a4,a1,8
+   100be:	fb65                	bnez	a4,100ae <main+0x84>
+   100c0:	4b80                	lw	s0,16(a5)
+   100c2:	4fdc                	lw	a5,28(a5)
+   100c4:	4715                	li	a4,5
+   100c6:	881d                	andi	s0,s0,7
+   100c8:	00000617          	auipc	a2,0x0
+   100cc:	1e060613          	addi	a2,a2,480 # 102a8 <kprintf+0x166>
+   100d0:	00876763          	bltu	a4,s0,100de <main+0xb4>
+   100d4:	00241713          	slli	a4,s0,0x2
+   100d8:	9726                	add	a4,a4,s1
+   100da:	7f072603          	lw	a2,2032(a4)
+   100de:	85a2                	mv	a1,s0
+   100e0:	00000717          	auipc	a4,0x0
+   100e4:	25070713          	addi	a4,a4,592 # 10330 <kprintf+0x1ee>
+   100e8:	4681                	li	a3,0
+   100ea:	00000517          	auipc	a0,0x0
+   100ee:	24e50513          	addi	a0,a0,590 # 10338 <kprintf+0x1f6>
+   100f2:	2881                	jal	10142 <kprintf>
+   100f4:	00000597          	auipc	a1,0x0
+   100f8:	1c458593          	addi	a1,a1,452 # 102b8 <kprintf+0x176>
+   100fc:	e409                	bnez	s0,10106 <main+0xdc>
+   100fe:	00000597          	auipc	a1,0x0
+   10102:	1b258593          	addi	a1,a1,434 # 102b0 <kprintf+0x16e>
+   10106:	00000517          	auipc	a0,0x0
+   1010a:	26a50513          	addi	a0,a0,618 # 10370 <kprintf+0x22e>
+   1010e:	2815                	jal	10142 <kprintf>
+   10110:	b765                	j	100b8 <main+0x8e>
+
+00010112 <kputc>:
+   10112:	640007b7          	lui	a5,0x64000
+   10116:	40a7a72f          	amoor.w	a4,a0,(a5)
+   1011a:	fe074ee3          	bltz	a4,10116 <kputc+0x4>
+   1011e:	8082                	ret
+
+00010120 <kputs>:
+   10120:	1141                	addi	sp,sp,-16
+   10122:	c422                	sw	s0,8(sp)
+   10124:	c606                	sw	ra,12(sp)
+   10126:	842a                	mv	s0,a0
+   10128:	00044503          	lbu	a0,0(s0) # 64003000 <__global_pointer$+0x63ff1c20>
+   1012c:	e901                	bnez	a0,1013c <kputs+0x1c>
+   1012e:	4535                	li	a0,13
+   10130:	37cd                	jal	10112 <kputc>
+   10132:	4422                	lw	s0,8(sp)
+   10134:	40b2                	lw	ra,12(sp)
+   10136:	4529                	li	a0,10
+   10138:	0141                	addi	sp,sp,16
+   1013a:	bfe1                	j	10112 <kputc>
+   1013c:	3fd9                	jal	10112 <kputc>
+   1013e:	0405                	addi	s0,s0,1
+   10140:	b7e5                	j	10128 <kputs+0x8>
+
+00010142 <kprintf>:
+   10142:	7135                	addi	sp,sp,-160
+   10144:	cb3e                	sw	a5,148(sp)
+   10146:	de86                	sw	ra,124(sp)
+   10148:	015c                	addi	a5,sp,132
+   1014a:	dca2                	sw	s0,120(sp)
+   1014c:	daa6                	sw	s1,116(sp)
+   1014e:	d8ca                	sw	s2,112(sp)
+   10150:	d6ce                	sw	s3,108(sp)
+   10152:	d4d2                	sw	s4,104(sp)
+   10154:	d2d6                	sw	s5,100(sp)
+   10156:	d0da                	sw	s6,96(sp)
+   10158:	cede                	sw	s7,92(sp)
+   1015a:	cce2                	sw	s8,88(sp)
+   1015c:	c32e                	sw	a1,132(sp)
+   1015e:	c532                	sw	a2,136(sp)
+   10160:	c736                	sw	a3,140(sp)
+   10162:	c93a                	sw	a4,144(sp)
+   10164:	cd42                	sw	a6,152(sp)
+   10166:	cf46                	sw	a7,156(sp)
+   10168:	c63e                	sw	a5,12(sp)
+   1016a:	00150793          	addi	a5,a0,1
+   1016e:	00054503          	lbu	a0,0(a0)
+   10172:	c961                	beqz	a0,10242 <kprintf+0x100>
+   10174:	02500993          	li	s3,37
+   10178:	06c00913          	li	s2,108
+   1017c:	06300a13          	li	s4,99
+   10180:	06800a93          	li	s5,104
+   10184:	07300b13          	li	s6,115
+   10188:	00178493          	addi	s1,a5,1 # 64000001 <__global_pointer$+0x63feec21>
+   1018c:	0f350a63          	beq	a0,s3,10280 <kprintf+0x13e>
+   10190:	3749                	jal	10112 <kputc>
+   10192:	fff4c503          	lbu	a0,-1(s1)
+   10196:	87a6                	mv	a5,s1
+   10198:	a221                	j	102a0 <kprintf+0x15e>
+   1019a:	0d678063          	beq	a5,s6,1025a <kprintf+0x118>
+   1019e:	07800693          	li	a3,120
+   101a2:	0ed79b63          	bne	a5,a3,10298 <kprintf+0x156>
+   101a6:	47b2                	lw	a5,12(sp)
+   101a8:	4411                	li	s0,4
+   101aa:	00478693          	addi	a3,a5,4
+   101ae:	c636                	sw	a3,12(sp)
+   101b0:	0007ab83          	lw	s7,0(a5)
+   101b4:	e311                	bnez	a4,101b8 <kprintf+0x76>
+   101b6:	4471                	li	s0,28
+   101b8:	4c25                	li	s8,9
+   101ba:	008bd7b3          	srl	a5,s7,s0
+   101be:	00f7f713          	andi	a4,a5,15
+   101c2:	05770513          	addi	a0,a4,87
+   101c6:	00ec6463          	bltu	s8,a4,101ce <kprintf+0x8c>
+   101ca:	03070513          	addi	a0,a4,48
+   101ce:	1471                	addi	s0,s0,-4
+   101d0:	3789                	jal	10112 <kputc>
+   101d2:	fe0454e3          	bgez	s0,101ba <kprintf+0x78>
+   101d6:	a0c9                	j	10298 <kprintf+0x156>
+   101d8:	47b2                	lw	a5,12(sp)
+   101da:	0814                	addi	a3,sp,16
+   101dc:	04000613          	li	a2,64
+   101e0:	00478713          	addi	a4,a5,4
+   101e4:	439c                	lw	a5,0(a5)
+   101e6:	c63a                	sw	a4,12(sp)
+   101e8:	4701                	li	a4,0
+   101ea:	00e685b3          	add	a1,a3,a4
+   101ee:	00058023          	sb	zero,0(a1)
+   101f2:	0705                	addi	a4,a4,1
+   101f4:	fec71be3          	bne	a4,a2,101ea <kprintf+0xa8>
+   101f8:	03000513          	li	a0,48
+   101fc:	c3c1                	beqz	a5,1027c <kprintf+0x13a>
+   101fe:	4629                	li	a2,10
+   10200:	45a5                	li	a1,9
+   10202:	04f10413          	addi	s0,sp,79
+   10206:	fff44703          	lbu	a4,-1(s0)
+   1020a:	147d                	addi	s0,s0,-1
+   1020c:	00e400a3          	sb	a4,1(s0)
+   10210:	fe869be3          	bne	a3,s0,10206 <kprintf+0xc4>
+   10214:	02c7f733          	remu	a4,a5,a2
+   10218:	03070713          	addi	a4,a4,48
+   1021c:	00e10823          	sb	a4,16(sp)
+   10220:	02c7d733          	divu	a4,a5,a2
+   10224:	00f5f563          	bgeu	a1,a5,1022e <kprintf+0xec>
+   10228:	87ba                	mv	a5,a4
+   1022a:	bfe1                	j	10202 <kprintf+0xc0>
+   1022c:	35dd                	jal	10112 <kputc>
+   1022e:	00044503          	lbu	a0,0(s0)
+   10232:	0405                	addi	s0,s0,1
+   10234:	fd65                	bnez	a0,1022c <kprintf+0xea>
+   10236:	a08d                	j	10298 <kprintf+0x156>
+   10238:	0004c783          	lbu	a5,0(s1)
+   1023c:	0485                	addi	s1,s1,1
+   1023e:	4705                	li	a4,1
+   10240:	e7a1                	bnez	a5,10288 <kprintf+0x146>
+   10242:	50f6                	lw	ra,124(sp)
+   10244:	5466                	lw	s0,120(sp)
+   10246:	54d6                	lw	s1,116(sp)
+   10248:	5946                	lw	s2,112(sp)
+   1024a:	59b6                	lw	s3,108(sp)
+   1024c:	5a26                	lw	s4,104(sp)
+   1024e:	5a96                	lw	s5,100(sp)
+   10250:	5b06                	lw	s6,96(sp)
+   10252:	4bf6                	lw	s7,92(sp)
+   10254:	4c66                	lw	s8,88(sp)
+   10256:	610d                	addi	sp,sp,160
+   10258:	8082                	ret
+   1025a:	47b2                	lw	a5,12(sp)
+   1025c:	4380                	lw	s0,0(a5)
+   1025e:	00478713          	addi	a4,a5,4
+   10262:	c63a                	sw	a4,12(sp)
+   10264:	00044503          	lbu	a0,0(s0)
+   10268:	c905                	beqz	a0,10298 <kprintf+0x156>
+   1026a:	3565                	jal	10112 <kputc>
+   1026c:	0405                	addi	s0,s0,1
+   1026e:	bfdd                	j	10264 <kprintf+0x122>
+   10270:	47b2                	lw	a5,12(sp)
+   10272:	0007c503          	lbu	a0,0(a5)
+   10276:	00478713          	addi	a4,a5,4
+   1027a:	c63a                	sw	a4,12(sp)
+   1027c:	3d59                	jal	10112 <kputc>
+   1027e:	a829                	j	10298 <kprintf+0x156>
+   10280:	fff4c783          	lbu	a5,-1(s1)
+   10284:	dfdd                	beqz	a5,10242 <kprintf+0x100>
+   10286:	4701                	li	a4,0
+   10288:	f52788e3          	beq	a5,s2,101d8 <kprintf+0x96>
+   1028c:	f0f967e3          	bltu	s2,a5,1019a <kprintf+0x58>
+   10290:	ff4780e3          	beq	a5,s4,10270 <kprintf+0x12e>
+   10294:	fb5782e3          	beq	a5,s5,10238 <kprintf+0xf6>
+   10298:	0004c503          	lbu	a0,0(s1)
+   1029c:	00148793          	addi	a5,s1,1
+   102a0:	ee0514e3          	bnez	a0,10188 <kprintf+0x46>
+   102a4:	bf79                	j	10242 <kprintf+0x100>
+
+Disassembly of section .rodata:
+
+000102a8 <cnn_weights-0x130>:
+   102a8:	6e55                	lui	t3,0x15
+   102aa:	776f6e6b          	.4byte	0x776f6e6b
+   102ae:	006e                	c.slli	zero,0x1b
+   102b0:	4150                	lw	a2,4(a0)
+   102b2:	00005353          	.4byte	0x5353
+   102b6:	0000                	unimp
+   102b8:	4146                	lw	sp,80(sp)
+   102ba:	4c49                	li	s8,18
+   102bc:	0000                	unimp
+   102be:	0000                	unimp
+   102c0:	0a0d                	addi	s4,s4,3
+   102c2:	204e4e43          	.4byte	0x204e4e43
+   102c6:	70696843          	.4byte	0x70696843
+   102ca:	6179                	addi	sp,sp,464
+   102cc:	6472                	.2byte	0x6472
+   102ce:	6420                	.2byte	0x6420
+   102d0:	6d65                	lui	s10,0x19
+   102d2:	65203a6f          	jal	s4,13924 <__global_pointer$+0x2544>
+   102d6:	626d                	lui	tp,0x1b
+   102d8:	6465                	lui	s0,0x19
+   102da:	6564                	.2byte	0x6564
+   102dc:	2d64                	.2byte	0x2d64
+   102de:	656d                	lui	a0,0x1b
+   102e0:	6f6d                	lui	t5,0x1b
+   102e2:	7972                	.2byte	0x7972
+   102e4:	6320                	.2byte	0x6320
+   102e6:	7361                	lui	t1,0xffff8
+   102e8:	0d65                	addi	s10,s10,25 # 19019 <__global_pointer$+0x7c39>
+   102ea:	000a                	c.slli	zero,0x2
+   102ec:	6f4c                	.2byte	0x6f4c
+   102ee:	6461                	lui	s0,0x18
+   102f0:	6465                	lui	s0,0x19
+   102f2:	7720                	.2byte	0x7720
+   102f4:	6965                	lui	s2,0x19
+   102f6:	73746867          	.4byte	0x73746867
+   102fa:	253d                	jal	10928 <cnn_weights+0x550>
+   102fc:	206c                	.2byte	0x206c
+   102fe:	706d6173          	csrrsi	sp,0x706,26
+   10302:	656c                	.2byte	0x656c
+   10304:	6c253d73          	csrrc	s10,0x6c2,a0
+   10308:	0a0d                	addi	s4,s4,3
+   1030a:	0000                	unimp
+   1030c:	204e4e43          	.4byte	0x204e4e43
+   10310:	5245                	li	tp,-15
+   10312:	4f52                	lw	t5,20(sp)
+   10314:	2052                	.2byte	0x2052
+   10316:	74617473          	csrrci	s0,0x746,2
+   1031a:	7375                	lui	t1,0xffffd
+   1031c:	303d                	jal	fb4a <_prog_start-0x4b6>
+   1031e:	2578                	.2byte	0x2578
+   10320:	2078                	.2byte	0x2078
+   10322:	6974                	.2byte	0x6974
+   10324:	656d                	lui	a0,0x1b
+   10326:	3d74756f          	jal	a0,57efc <__global_pointer$+0x46b1c>
+   1032a:	6c25                	lui	s8,0x9
+   1032c:	0a0d                	addi	s4,s4,3
+   1032e:	0000                	unimp
+   10330:	6150                	.2byte	0x6150
+   10332:	00646563          	bltu	s0,t1,1033c <kprintf+0x1fa>
+   10336:	0000                	unimp
+   10338:	204e4e43          	.4byte	0x204e4e43
+   1033c:	4552                	lw	a0,20(sp)
+   1033e:	544c5553          	.4byte	0x544c5553
+   10342:	6320                	.2byte	0x6320
+   10344:	616c                	.2byte	0x616c
+   10346:	253d7373          	csrrci	t1,0x253,26
+   1034a:	206c                	.2byte	0x206c
+   1034c:	2528                	.2byte	0x2528
+   1034e:	202c2973          	csrrs	s2,0x202,s8
+   10352:	7865                	lui	a6,0xffff9
+   10354:	6570                	.2byte	0x6570
+   10356:	64657463          	bgeu	a0,t1,1099e <cnn_weights+0x5c6>
+   1035a:	253d                	jal	10988 <cnn_weights+0x5b0>
+   1035c:	206c                	.2byte	0x206c
+   1035e:	2528                	.2byte	0x2528
+   10360:	202c2973          	csrrs	s2,0x202,s8
+   10364:	6c637963          	bgeu	t1,t1,10a36 <cnn_weights+0x65e>
+   10368:	7365                	lui	t1,0xffff9
+   1036a:	253d                	jal	10998 <cnn_weights+0x5c0>
+   1036c:	0d6c                	addi	a1,sp,668
+   1036e:	000a                	c.slli	zero,0x2
+   10370:	204e4e43          	.4byte	0x204e4e43
+   10374:	4554                	lw	a3,12(a0)
+   10376:	25205453          	.4byte	0x25205453
+   1037a:	000a0d73          	.4byte	0xa0d73
+   1037e:	0000                	unimp
+   10380:	7441                	lui	s0,0xffff0
+   10382:	6972                	.2byte	0x6972
+   10384:	6c61                	lui	s8,0x18
+   10386:	7020                	.2byte	0x7020
+   10388:	6572                	.2byte	0x6572
+   1038a:	616d                	addi	sp,sp,240
+   1038c:	7574                	.2byte	0x7574
+   1038e:	6572                	.2byte	0x6572
+   10390:	0000                	unimp
+   10392:	0000                	unimp
+   10394:	654c                	.2byte	0x654c
+   10396:	7466                	.2byte	0x7466
+   10398:	6220                	.2byte	0x6220
+   1039a:	6e75                	lui	t3,0x1d
+   1039c:	6c64                	.2byte	0x6c64
+   1039e:	2065                	jal	10446 <cnn_weights+0x6e>
+   103a0:	7262                	.2byte	0x7262
+   103a2:	6e61                	lui	t3,0x18
+   103a4:	62206863          	bltu	zero,sp,109d4 <cnn_weights+0x5fc>
+   103a8:	6f6c                	.2byte	0x6f6c
+   103aa:	00006b63          	bltu	zero,zero,103c0 <kprintf+0x27e>
+   103ae:	0000                	unimp
+   103b0:	6f4e                	.2byte	0x6f4e
+   103b2:	6d72                	.2byte	0x6d72
+   103b4:	6c61                	lui	s8,0x18
+   103b6:	0000                	unimp
+   103b8:	6952                	.2byte	0x6952
+   103ba:	20746867          	.4byte	0x20746867
+   103be:	7562                	.2byte	0x7562
+   103c0:	646e                	.2byte	0x646e
+   103c2:	656c                	.2byte	0x656c
+   103c4:	6220                	.2byte	0x6220
+   103c6:	6172                	.2byte	0x6172
+   103c8:	636e                	.2byte	0x636e
+   103ca:	2068                	.2byte	0x2068
+   103cc:	6c62                	.2byte	0x6c62
+   103ce:	006b636f          	jal	t1,c63d4 <__global_pointer$+0xb4ff4>
+   103d2:	0000                	unimp
+   103d4:	5650                	lw	a2,44(a2)
+   103d6:	          	.4byte	0x20043
+
+000103d8 <cnn_weights>:
+   103d8:	0002                	c.slli64	zero
+   103da:	0000                	unimp
+   103dc:	ffea                	.2byte	0xffea
+   103de:	0021000f          	.4byte	0x21000f
+   103e2:	0000                	unimp
+   103e4:	000e                	c.slli	zero,0x3
+   103e6:	0000                	unimp
+   103e8:	000ffff7          	.4byte	0xffff7
+   103ec:	000ffff7          	.4byte	0xffff7
+   103f0:	0016                	c.slli	zero,0x5
+   103f2:	0000                	unimp
+   103f4:	001d                	c.nop	7
+   103f6:	0000                	unimp
+   103f8:	000ffffb          	.4byte	0xffffb
+   103fc:	ffec                	.2byte	0xffec
+   103fe:	0013000f          	.4byte	0x13000f
+   10402:	0000                	unimp
+   10404:	00000013          	nop
+   10408:	fffd                	bnez	a5,10406 <cnn_weights+0x2e>
+   1040a:	ffed000f          	.4byte	0xffed000f
+   1040e:	0003000f          	.4byte	0x3000f
+   10412:	0000                	unimp
+   10414:	fffc                	.2byte	0xfffc
+   10416:	0002000f          	.4byte	0x2000f
+   1041a:	0000                	unimp
+   1041c:	ffde                	.2byte	0xffde
+   1041e:	ffff000f          	.4byte	0xffff000f
+   10422:	ffff000f          	.4byte	0xffff000f
+   10426:	0001000f          	.4byte	0x1000f
+   1042a:	0000                	unimp
+   1042c:	fff2                	.2byte	0xfff2
+   1042e:	0003000f          	.4byte	0x3000f
+   10432:	0000                	unimp
+   10434:	000fffef          	jal	t6,10f434 <__global_pointer$+0xfe054>
+   10438:	0004                	.2byte	0x4
+   1043a:	0000                	unimp
+   1043c:	000ffffb          	.4byte	0xffffb
+   10440:	0004                	.2byte	0x4
+   10442:	0000                	unimp
+   10444:	ffdc                	.2byte	0xffdc
+   10446:	0005000f          	.4byte	0x5000f
+   1044a:	0000                	unimp
+   1044c:	ffea                	.2byte	0xffea
+   1044e:	ffff000f          	.4byte	0xffff000f
+   10452:	0011000f          	.4byte	0x11000f
+   10456:	0000                	unimp
+   10458:	0001                	nop
+   1045a:	0000                	unimp
+   1045c:	ffdd                	bnez	a5,1041a <cnn_weights+0x42>
+   1045e:	000d000f          	.4byte	0xd000f
+   10462:	0000                	unimp
+   10464:	000e                	c.slli	zero,0x3
+   10466:	0000                	unimp
+   10468:	0002                	c.slli64	zero
+   1046a:	0000                	unimp
+   1046c:	0029                	c.nop	10
+   1046e:	0000                	unimp
+   10470:	0025                	c.nop	9
+   10472:	0000                	unimp
+   10474:	00000017          	auipc	zero,0x0
+   10478:	0005                	c.nop	1
+   1047a:	0000                	unimp
+   1047c:	0038                	addi	a4,sp,8
+   1047e:	0000                	unimp
+   10480:	000ffff3          	csrrci	t6,ustatus,31
+   10484:	fff6                	.2byte	0xfff6
+   10486:	000a000f          	.4byte	0xa000f
+   1048a:	0000                	unimp
+   1048c:	ffe8                	.2byte	0xffe8
+   1048e:	fff7000f          	.4byte	0xfff7000f
+   10492:	fffe000f          	.4byte	0xfffe000f
+   10496:	fffb000f          	.4byte	0xfffb000f
+   1049a:	ffe0000f          	.4byte	0xffe0000f
+   1049e:	000c000f          	.4byte	0xc000f
+   104a2:	0000                	unimp
+   104a4:	0005                	c.nop	1
+   104a6:	0000                	unimp
+   104a8:	0018                	.2byte	0x18
+   104aa:	0000                	unimp
+   104ac:	00000017          	auipc	zero,0x0
+   104b0:	001e                	c.slli	zero,0x7
+   104b2:	0000                	unimp
+   104b4:	ffe2                	.2byte	0xffe2
+   104b6:	fff8000f          	.4byte	0xfff8000f
+   104ba:	0011000f          	.4byte	0x11000f
+   104be:	0000                	unimp
+   104c0:	0005                	c.nop	1
+   104c2:	0000                	unimp
+   104c4:	ffe6                	.2byte	0xffe6
+   104c6:	0000000f          	fence	unknown,unknown
+   104ca:	0000                	unimp
+   104cc:	0005                	c.nop	1
+   104ce:	0000                	unimp
+   104d0:	fffc                	.2byte	0xfffc
+   104d2:	0004000f          	.4byte	0x4000f
+   104d6:	0000                	unimp
+   104d8:	fffe                	.2byte	0xfffe
+   104da:	0014000f          	.4byte	0x14000f
+   104de:	0000                	unimp
+   104e0:	000c                	.2byte	0xc
+   104e2:	0000                	unimp
+   104e4:	0000000b          	.4byte	0xb
+   104e8:	fff9                	bnez	a5,104c6 <cnn_weights+0xee>
+   104ea:	fffd000f          	.4byte	0xfffd000f
+   104ee:	0006000f          	.4byte	0x6000f
+   104f2:	0000                	unimp
+   104f4:	fff4                	.2byte	0xfff4
+   104f6:	0004000f          	.4byte	0x4000f
+   104fa:	0000                	unimp
+   104fc:	0015                	c.nop	5
+   104fe:	0000                	unimp
+   10500:	000ffffb          	.4byte	0xffffb
+   10504:	000fffbf 000fffef 	.8byte	0xfffef000fffbf
+   1050c:	0005                	c.nop	1
+   1050e:	0000                	unimp
+   10510:	0004                	.2byte	0x4
+   10512:	0000                	unimp
+   10514:	0002                	c.slli64	zero
+   10516:	0000                	unimp
+   10518:	000ffffb          	.4byte	0xffffb
+   1051c:	0006                	c.slli	zero,0x1
+   1051e:	0000                	unimp
+   10520:	0002                	c.slli64	zero
+   10522:	0000                	unimp
+   10524:	001d                	c.nop	7
+   10526:	0000                	unimp
+   10528:	fff5                	bnez	a5,10524 <cnn_weights+0x14c>
+   1052a:	ffee000f          	.4byte	0xffee000f
+   1052e:	000b000f          	.4byte	0xb000f
+   10532:	0000                	unimp
+   10534:	0000000f          	fence	unknown,unknown
+   10538:	000ffff3          	csrrci	t6,ustatus,31
+   1053c:	0019                	c.nop	6
+	...
+   10546:	0000                	unimp
+   10548:	fff5                	bnez	a5,10544 <cnn_weights+0x16c>
+   1054a:	0014000f          	.4byte	0x14000f
+   1054e:	0000                	unimp
+   10550:	fffe                	.2byte	0xfffe
+   10552:	000c000f          	.4byte	0xc000f
+   10556:	0000                	unimp
+   10558:	000d                	c.nop	3
+   1055a:	0000                	unimp
+   1055c:	000a                	c.slli	zero,0x2
+   1055e:	0000                	unimp
+   10560:	ffde                	.2byte	0xffde
+   10562:	0004000f          	.4byte	0x4000f
+   10566:	0000                	unimp
+   10568:	00000003          	lb	zero,0(zero) # 0 <_prog_start-0x10000>
+   1056c:	ffe6                	.2byte	0xffe6
+   1056e:	0010000f          	fence	unknown,w
+   10572:	0000                	unimp
+   10574:	0001                	nop
+   10576:	0000                	unimp
+   10578:	0002                	c.slli64	zero
+   1057a:	0000                	unimp
+   1057c:	0000                	unimp
+   1057e:	0000                	unimp
+   10580:	ffec                	.2byte	0xffec
+   10582:	0006000f          	.4byte	0x6000f
+   10586:	0000                	unimp
+   10588:	0005                	c.nop	1
+   1058a:	0000                	unimp
+   1058c:	0000                	unimp
+   1058e:	0000                	unimp
+   10590:	00000007          	.4byte	0x7
+   10594:	ffee                	.2byte	0xffee
+   10596:	0005000f          	.4byte	0x5000f
+   1059a:	0000                	unimp
+   1059c:	00000003          	lb	zero,0(zero) # 0 <_prog_start-0x10000>
+   105a0:	00000003          	lb	zero,0(zero) # 0 <_prog_start-0x10000>
+   105a4:	ffe6                	.2byte	0xffe6
+   105a6:	000a000f          	.4byte	0xa000f
+   105aa:	0000                	unimp
+   105ac:	0001                	nop
+   105ae:	0000                	unimp
+   105b0:	0000000b          	.4byte	0xb
+   105b4:	0012                	c.slli	zero,0x4
+   105b6:	0000                	unimp
+   105b8:	fff4                	.2byte	0xfff4
+   105ba:	ffeb000f          	.4byte	0xffeb000f
+   105be:	0003000f          	.4byte	0x3000f
+   105c2:	0000                	unimp
+   105c4:	fffd                	bnez	a5,105c2 <cnn_weights+0x1ea>
+   105c6:	000b000f          	.4byte	0xb000f
+   105ca:	0000                	unimp
+   105cc:	fff8                	.2byte	0xfff8
+   105ce:	ffed000f          	.4byte	0xffed000f
+   105d2:	ffed000f          	.4byte	0xffed000f
+   105d6:	0034000f          	.4byte	0x34000f
+   105da:	0000                	unimp
+   105dc:	000ffffb          	.4byte	0xffffb
+   105e0:	ffd8                	.2byte	0xffd8
+   105e2:	ffd5000f          	.4byte	0xffd5000f
+   105e6:	fff6000f          	.4byte	0xfff6000f
+   105ea:	0017000f          	.4byte	0x17000f
+   105ee:	0000                	unimp
+   105f0:	0000                	unimp
+   105f2:	0000                	unimp
+   105f4:	fff9                	bnez	a5,105d2 <cnn_weights+0x1fa>
+   105f6:	0004000f          	.4byte	0x4000f
+   105fa:	0000                	unimp
+   105fc:	0001                	nop
+   105fe:	0000                	unimp
+   10600:	ffff                	.2byte	0xffff
+   10602:	ffe6000f          	.4byte	0xffe6000f
+   10606:	ffe4000f          	.4byte	0xffe4000f
+   1060a:	0012000f          	.4byte	0x12000f
+   1060e:	0000                	unimp
+   10610:	0012                	c.slli	zero,0x4
+   10612:	0000                	unimp
+   10614:	000fffeb          	.4byte	0xfffeb
+   10618:	ffea                	.2byte	0xffea
+   1061a:	0017000f          	.4byte	0x17000f
+   1061e:	0000                	unimp
+   10620:	0011                	c.nop	4
+   10622:	0000                	unimp
+   10624:	fff4                	.2byte	0xfff4
+   10626:	ffed000f          	.4byte	0xffed000f
+   1062a:	0012000f          	.4byte	0x12000f
+   1062e:	0000                	unimp
+   10630:	0000000b          	.4byte	0xb
+   10634:	000fffcf          	.4byte	0xfffcf
+   10638:	ffed                	bnez	a5,10632 <cnn_weights+0x25a>
+   1063a:	000a000f          	.4byte	0xa000f
+   1063e:	0000                	unimp
+   10640:	ffde                	.2byte	0xffde
+   10642:	fff4000f          	.4byte	0xfff4000f
+   10646:	0007000f          	.4byte	0x7000f
+   1064a:	0000                	unimp
+   1064c:	00000013          	nop
+   10650:	fff6                	.2byte	0xfff6
+   10652:	fffd000f          	.4byte	0xfffd000f
+   10656:	ffe0000f          	.4byte	0xffe0000f
+   1065a:	ffed000f          	.4byte	0xffed000f
+   1065e:	0026000f          	.4byte	0x26000f
+   10662:	0000                	unimp
+   10664:	ffdd                	bnez	a5,10622 <cnn_weights+0x24a>
+   10666:	ffdb000f          	.4byte	0xffdb000f
+   1066a:	fff9000f          	.4byte	0xfff9000f
+   1066e:	0005000f          	.4byte	0x5000f
+   10672:	0000                	unimp
+   10674:	000ffffb          	.4byte	0xffffb
+   10678:	ffe1                	bnez	a5,10650 <cnn_weights+0x278>
+   1067a:	0006000f          	.4byte	0x6000f
+   1067e:	0000                	unimp
+   10680:	fffe                	.2byte	0xfffe
+   10682:	001a000f          	.4byte	0x1a000f
+   10686:	0000                	unimp
+   10688:	0000000b          	.4byte	0xb
+   1068c:	fffe                	.2byte	0xfffe
+   1068e:	fffe000f          	.4byte	0xfffe000f
+   10692:	0005000f          	.4byte	0x5000f
+   10696:	0000                	unimp
+   10698:	ffed                	bnez	a5,10692 <cnn_weights+0x2ba>
+   1069a:	fff7000f          	.4byte	0xfff7000f
+   1069e:	fffd000f          	.4byte	0xfffd000f
+   106a2:	000c000f          	.4byte	0xc000f
+   106a6:	0000                	unimp
+   106a8:	ffbd                	bnez	a5,10626 <cnn_weights+0x24e>
+   106aa:	0006000f          	.4byte	0x6000f
+   106ae:	0000                	unimp
+   106b0:	00000007          	.4byte	0x7
+   106b4:	ffe4                	.2byte	0xffe4
+   106b6:	000f000f          	.4byte	0xf000f
+   106ba:	0000                	unimp
+   106bc:	0010                	.2byte	0x10
+   106be:	0000                	unimp
+   106c0:	fff9                	bnez	a5,1069e <cnn_weights+0x2c6>
+   106c2:	000a000f          	.4byte	0xa000f
+   106c6:	0000                	unimp
+   106c8:	0009                	c.nop	2
+   106ca:	0000                	unimp
+   106cc:	0000                	unimp
+   106ce:	0000                	unimp
+   106d0:	fff8                	.2byte	0xfff8
+   106d2:	ffdc000f          	.4byte	0xffdc000f
+   106d6:	fff1000f          	.4byte	0xfff1000f
+   106da:	0012000f          	.4byte	0x12000f
+   106de:	0000                	unimp
+   106e0:	ffe4                	.2byte	0xffe4
+   106e2:	ffee000f          	.4byte	0xffee000f
+   106e6:	ffe3000f          	.4byte	0xffe3000f
+   106ea:	fff7000f          	.4byte	0xfff7000f
+   106ee:	fff7000f          	.4byte	0xfff7000f
+   106f2:	fff1000f          	.4byte	0xfff1000f
+   106f6:	0015000f          	.4byte	0x15000f
+   106fa:	0000                	unimp
+   106fc:	fffa                	.2byte	0xfffa
+   106fe:	fff6000f          	.4byte	0xfff6000f
+   10702:	ffdd000f          	.4byte	0xffdd000f
+   10706:	ffff000f          	.4byte	0xffff000f
+   1070a:	0000000f          	fence	unknown,unknown
+   1070e:	0000                	unimp
+   10710:	fff2                	.2byte	0xfff2
+   10712:	fff5000f          	.4byte	0xfff5000f
+   10716:	ffd3000f          	.4byte	0xffd3000f
+   1071a:	0008000f          	.4byte	0x8000f
+   1071e:	0000                	unimp
+   10720:	fffc                	.2byte	0xfffc
+   10722:	0005000f          	.4byte	0x5000f
+   10726:	0000                	unimp
+   10728:	000c                	.2byte	0xc
+   1072a:	0000                	unimp
+   1072c:	0019                	c.nop	6
+   1072e:	0000                	unimp
+   10730:	0000                	unimp
+   10732:	0000                	unimp
+   10734:	fffa                	.2byte	0xfffa
+   10736:	0009000f          	.4byte	0x9000f
+   1073a:	0000                	unimp
+   1073c:	00000017          	auipc	zero,0x0
+   10740:	ffee                	.2byte	0xffee
+   10742:	ffef000f          	.4byte	0xffef000f
+   10746:	fff7000f          	.4byte	0xfff7000f
+   1074a:	ffdd000f          	.4byte	0xffdd000f
+   1074e:	fff3000f          	.4byte	0xfff3000f
+   10752:	ffe1000f          	.4byte	0xffe1000f
+   10756:	fff5000f          	.4byte	0xfff5000f
+   1075a:	001d000f          	.4byte	0x1d000f
+   1075e:	0000                	unimp
+   10760:	00000007          	.4byte	0x7
+   10764:	fffe                	.2byte	0xfffe
+   10766:	001b000f          	.4byte	0x1b000f
+   1076a:	0000                	unimp
+   1076c:	000fffef          	jal	t6,10f76c <__global_pointer$+0xfe38c>
+   10770:	000ffffb          	.4byte	0xffffb
+   10774:	0012                	c.slli	zero,0x4
+   10776:	0000                	unimp
+   10778:	0015                	c.nop	5
+   1077a:	0000                	unimp
+   1077c:	000a                	c.slli	zero,0x2
+   1077e:	0000                	unimp
+   10780:	fffa                	.2byte	0xfffa
+   10782:	0018000f          	.4byte	0x18000f
+   10786:	0000                	unimp
+   10788:	0002                	c.slli64	zero
+   1078a:	0000                	unimp
+   1078c:	000fffdb          	.4byte	0xfffdb
+   10790:	0000000f          	fence	unknown,unknown
+   10794:	0015                	c.nop	5
+   10796:	0000                	unimp
+   10798:	000ffff7          	.4byte	0xffff7
+   1079c:	ffe1                	bnez	a5,10774 <cnn_weights+0x39c>
+   1079e:	fff0000f          	.4byte	0xfff0000f
+   107a2:	000f000f          	.4byte	0xf000f
+   107a6:	0000                	unimp
+   107a8:	0014                	.2byte	0x14
+   107aa:	0000                	unimp
+   107ac:	ffe5                	bnez	a5,107a4 <cnn_weights+0x3cc>
+   107ae:	fffa000f          	.4byte	0xfffa000f
+   107b2:	0003000f          	.4byte	0x3000f
+   107b6:	0000                	unimp
+   107b8:	000a                	c.slli	zero,0x2
+   107ba:	0000                	unimp
+   107bc:	ffdd                	bnez	a5,1077a <cnn_weights+0x3a2>
+   107be:	0001000f          	.4byte	0x1000f
+   107c2:	0000                	unimp
+   107c4:	00000017          	auipc	zero,0x0
+   107c8:	0014                	.2byte	0x14
+   107ca:	0000                	unimp
+   107cc:	fffd                	bnez	a5,107ca <cnn_weights+0x3f2>
+   107ce:	0020000f          	fence	unknown,r
+   107d2:	0000                	unimp
+   107d4:	00000003          	lb	zero,0(zero) # 0 <_prog_start-0x10000>
+   107d8:	00000033          	add	zero,zero,zero
+   107dc:	0000000b          	.4byte	0xb
+   107e0:	ffbe                	.2byte	0xffbe
+   107e2:	ffef000f          	.4byte	0xffef000f
+   107e6:	ffc3000f          	.4byte	0xffc3000f
+   107ea:	0005000f          	.4byte	0x5000f
+   107ee:	0000                	unimp
+   107f0:	0000                	unimp
+   107f2:	0000                	unimp
+   107f4:	ffac                	.2byte	0xffac
+   107f6:	0016000f          	.4byte	0x16000f
+   107fa:	0000                	unimp
+   107fc:	000e                	c.slli	zero,0x3
+   107fe:	0000                	unimp
+   10800:	0004                	.2byte	0x4
+   10802:	0000                	unimp
+   10804:	000fffcb          	.4byte	0xfffcb
+   10808:	ffc9                	bnez	a5,107a2 <cnn_weights+0x3ca>
+   1080a:	0010000f          	fence	unknown,w
+   1080e:	0000                	unimp
+   10810:	fff8                	.2byte	0xfff8
+   10812:	ffe0000f          	.4byte	0xffe0000f
+   10816:	fff5000f          	.4byte	0xfff5000f
+   1081a:	000c000f          	.4byte	0xc000f
+   1081e:	0000                	unimp
+   10820:	000ffff7          	.4byte	0xffff7
+   10824:	fff8                	.2byte	0xfff8
+   10826:	000f000f          	.4byte	0xf000f
+   1082a:	0000                	unimp
+   1082c:	ffe9                	bnez	a5,10806 <cnn_weights+0x42e>
+   1082e:	ffcd000f          	.4byte	0xffcd000f
+   10832:	fff7000f          	.4byte	0xfff7000f
+   10836:	fff3000f          	.4byte	0xfff3000f
+   1083a:	ffef000f          	.4byte	0xffef000f
+   1083e:	ffe0000f          	.4byte	0xffe0000f
+   10842:	fff4000f          	.4byte	0xfff4000f
+   10846:	ffea000f          	.4byte	0xffea000f
+   1084a:	0010000f          	fence	unknown,w
+   1084e:	0000                	unimp
+   10850:	003d                	c.nop	15
+   10852:	0000                	unimp
+   10854:	0015                	c.nop	5
+   10856:	0000                	unimp
+   10858:	0000                	unimp
+   1085a:	0000                	unimp
+   1085c:	ffed                	bnez	a5,10856 <cnn_weights+0x47e>
+   1085e:	fff1000f          	.4byte	0xfff1000f
+   10862:	000b000f          	.4byte	0xb000f
+   10866:	0000                	unimp
+   10868:	000c                	.2byte	0xc
+   1086a:	0000                	unimp
+   1086c:	0001                	nop
+   1086e:	0000                	unimp
+   10870:	0005                	c.nop	1
+   10872:	0000                	unimp
+   10874:	ffe9                	bnez	a5,1084e <cnn_weights+0x476>
+   10876:	ffe6000f          	.4byte	0xffe6000f
+   1087a:	ffcb000f          	.4byte	0xffcb000f
+   1087e:	0003000f          	.4byte	0x3000f
+   10882:	0000                	unimp
+   10884:	ffed                	bnez	a5,1087e <cnn_weights+0x4a6>
+   10886:	001a000f          	.4byte	0x1a000f
+   1088a:	0000                	unimp
+   1088c:	ffca                	.2byte	0xffca
+   1088e:	fff4000f          	.4byte	0xfff4000f
+   10892:	ffff000f          	.4byte	0xffff000f
+   10896:	000c000f          	.4byte	0xc000f
+   1089a:	0000                	unimp
+   1089c:	0010                	.2byte	0x10
+   1089e:	0000                	unimp
+   108a0:	fff8                	.2byte	0xfff8
+   108a2:	fff9000f          	.4byte	0xfff9000f
+   108a6:	fff0000f          	.4byte	0xfff0000f
+   108aa:	0000000f          	fence	unknown,unknown
+   108ae:	0000                	unimp
+   108b0:	000ffffb          	.4byte	0xffffb
+   108b4:	0016                	c.slli	zero,0x5
+   108b6:	0000                	unimp
+   108b8:	0016                	c.slli	zero,0x5
+   108ba:	0000                	unimp
+   108bc:	0000000b          	.4byte	0xb
+   108c0:	0014                	.2byte	0x14
+   108c2:	0000                	unimp
+   108c4:	0000000b          	.4byte	0xb
+   108c8:	fff9                	bnez	a5,108a6 <cnn_weights+0x4ce>
+   108ca:	0002000f          	.4byte	0x2000f
+   108ce:	0000                	unimp
+   108d0:	0010                	.2byte	0x10
+   108d2:	0000                	unimp
+   108d4:	fff1                	bnez	a5,108b0 <cnn_weights+0x4d8>
+   108d6:	ffd5000f          	.4byte	0xffd5000f
+   108da:	000e000f          	.4byte	0xe000f
+   108de:	0000                	unimp
+   108e0:	0018                	.2byte	0x18
+   108e2:	0000                	unimp
+   108e4:	0014                	.2byte	0x14
+   108e6:	0000                	unimp
+   108e8:	0009                	c.nop	2
+   108ea:	0000                	unimp
+   108ec:	ffe9                	bnez	a5,108c6 <cnn_weights+0x4ee>
+   108ee:	fff5000f          	.4byte	0xfff5000f
+   108f2:	0009000f          	.4byte	0x9000f
+   108f6:	0000                	unimp
+   108f8:	ffde                	.2byte	0xffde
+   108fa:	0029000f          	.4byte	0x29000f
+   108fe:	0000                	unimp
+   10900:	0016                	c.slli	zero,0x5
+   10902:	0000                	unimp
+   10904:	ffe9                	bnez	a5,108de <cnn_weights+0x506>
+   10906:	0006000f          	.4byte	0x6000f
+   1090a:	0000                	unimp
+   1090c:	0001                	nop
+   1090e:	0000                	unimp
+   10910:	fff6                	.2byte	0xfff6
+   10912:	0009000f          	.4byte	0x9000f
+   10916:	0000                	unimp
+   10918:	0018                	.2byte	0x18
+   1091a:	0000                	unimp
+   1091c:	000ffff3          	csrrci	t6,ustatus,31
+   10920:	ffe1                	bnez	a5,108f8 <cnn_weights+0x520>
+   10922:	ffe2000f          	.4byte	0xffe2000f
+   10926:	fff9000f          	.4byte	0xfff9000f
+   1092a:	ffeb000f          	.4byte	0xffeb000f
+   1092e:	ff9d000f          	.4byte	0xff9d000f
+   10932:	fffd000f          	.4byte	0xfffd000f
+   10936:	ffec000f          	.4byte	0xffec000f
+   1093a:	0006000f          	.4byte	0x6000f
+   1093e:	0000                	unimp
+   10940:	fff5                	bnez	a5,1093c <cnn_weights+0x564>
+   10942:	0001000f          	.4byte	0x1000f
+   10946:	0000                	unimp
+   10948:	ffe9                	bnez	a5,10922 <cnn_weights+0x54a>
+   1094a:	0017000f          	.4byte	0x17000f
+   1094e:	0000                	unimp
+   10950:	0014                	.2byte	0x14
+   10952:	0000                	unimp
+   10954:	0000000f          	fence	unknown,unknown
+   10958:	0001                	nop
+   1095a:	0000                	unimp
+   1095c:	0000000b          	.4byte	0xb
+   10960:	0014                	.2byte	0x14
+   10962:	0000                	unimp
+   10964:	0001                	nop
+   10966:	0000                	unimp
+   10968:	0006                	c.slli	zero,0x1
+   1096a:	0000                	unimp
+   1096c:	ffde                	.2byte	0xffde
+   1096e:	0009000f          	.4byte	0x9000f
+   10972:	0000                	unimp
+   10974:	0014                	.2byte	0x14
+   10976:	0000                	unimp
+   10978:	ffa5                	bnez	a5,108f0 <cnn_weights+0x518>
+   1097a:	fff5000f          	.4byte	0xfff5000f
+   1097e:	ffcc000f          	.4byte	0xffcc000f
+   10982:	ffe8000f          	.4byte	0xffe8000f
+   10986:	fffe000f          	.4byte	0xfffe000f
+   1098a:	fff8000f          	.4byte	0xfff8000f
+   1098e:	fff6000f          	.4byte	0xfff6000f
+   10992:	0000000f          	fence	unknown,unknown
+   10996:	0000                	unimp
+   10998:	0000                	unimp
+   1099a:	0000                	unimp
+   1099c:	fffe                	.2byte	0xfffe
+   1099e:	0007000f          	.4byte	0x7000f
+   109a2:	0000                	unimp
+   109a4:	ffff                	.2byte	0xffff
+   109a6:	0007000f          	.4byte	0x7000f
+   109aa:	0000                	unimp
+   109ac:	fffa                	.2byte	0xfffa
+   109ae:	0005000f          	.4byte	0x5000f
+   109b2:	0000                	unimp
+   109b4:	0008                	.2byte	0x8
+   109b6:	0000                	unimp
+   109b8:	0000                	unimp
+   109ba:	0000                	unimp
+   109bc:	fffe                	.2byte	0xfffe
+   109be:	fffc000f          	.4byte	0xfffc000f
+   109c2:	0005000f          	.4byte	0x5000f
+   109c6:	0000                	unimp
+   109c8:	000ffff7          	.4byte	0xffff7
+   109cc:	0009                	c.nop	2
+   109ce:	0000                	unimp
+   109d0:	0002                	c.slli64	zero
+   109d2:	0000                	unimp
+   109d4:	fffd                	bnez	a5,109d2 <cnn_weights+0x5fa>
+   109d6:	0000000f          	fence	unknown,unknown
+   109da:	0000                	unimp
+   109dc:	000ffffb          	.4byte	0xffffb
+   109e0:	0000                	unimp
+   109e2:	0000                	unimp
+   109e4:	0000000b          	.4byte	0xb
+   109e8:	ffff                	.2byte	0xffff
+   109ea:	0006000f          	.4byte	0x6000f
+   109ee:	0000                	unimp
+   109f0:	0008                	.2byte	0x8
+   109f2:	0000                	unimp
+   109f4:	fff9                	bnez	a5,109d2 <cnn_weights+0x5fa>
+   109f6:	0000000f          	fence	unknown,unknown
+   109fa:	0000                	unimp
+   109fc:	0009                	c.nop	2
+   109fe:	0000                	unimp
+   10a00:	00000007          	.4byte	0x7
+   10a04:	fff9                	bnez	a5,109e2 <cnn_weights+0x60a>
+   10a06:	00a6000f          	.4byte	0xa6000f
+   10a0a:	0000                	unimp
+   10a0c:	00000057          	.4byte	0x57
+   10a10:	0166                	slli	sp,sp,0x19
+   10a12:	0000                	unimp
+   10a14:	00f0                	addi	a2,sp,76
+   10a16:	0000                	unimp
+   10a18:	000fffd7          	.4byte	0xfffd7
+   10a1c:	fd6c                	.2byte	0xfd6c
+   10a1e:	0083000f          	.4byte	0x83000f
+   10a22:	0000                	unimp
+   10a24:	0151                	addi	sp,sp,20
+   10a26:	0000                	unimp
+   10a28:	ffea                	.2byte	0xffea
+   10a2a:	000c000f          	.4byte	0xc000f
+   10a2e:	0000                	unimp
+   10a30:	0015                	c.nop	5
+   10a32:	0000                	unimp
+   10a34:	0008                	.2byte	0x8
+   10a36:	0000                	unimp
+   10a38:	0001                	nop
+   10a3a:	0000                	unimp
+   10a3c:	ffe5                	bnez	a5,10a34 <cnn_weights+0x65c>
+   10a3e:	ffbf000f          	.4byte	0xffbf000f
+   10a42:	000e000f          	.4byte	0xe000f
+   10a46:	0000                	unimp
+   10a48:	ffdf 000f ffd7      	.byte	0xdf, 0xff, 0x0f, 0x00, 0xd7, 0xff
+   10a4e:	0022000f          	.4byte	0x22000f
+   10a52:	0000                	unimp
+   10a54:	fffa                	.2byte	0xfffa
+   10a56:	ffcb000f          	.4byte	0xffcb000f
+   10a5a:	ffea000f          	.4byte	0xffea000f
+   10a5e:	0013000f          	.4byte	0x13000f
+   10a62:	0000                	unimp
+   10a64:	0006                	c.slli	zero,0x1
+   10a66:	0000                	unimp
+   10a68:	0000000b          	.4byte	0xb
+   10a6c:	0000000b          	.4byte	0xb
+   10a70:	002c                	addi	a1,sp,8
+   10a72:	0000                	unimp
+   10a74:	00000007          	.4byte	0x7
+   10a78:	0000000f          	fence	unknown,unknown
+   10a7c:	000ffffb          	.4byte	0xffffb
+   10a80:	ffd8                	.2byte	0xffd8
+   10a82:	fffc000f          	.4byte	0xfffc000f
+   10a86:	fffa000f          	.4byte	0xfffa000f
+   10a8a:	0012000f          	.4byte	0x12000f
+   10a8e:	0000                	unimp
+   10a90:	0000                	unimp
+   10a92:	0000                	unimp
+   10a94:	fff8                	.2byte	0xfff8
+   10a96:	0003000f          	.4byte	0x3000f
+   10a9a:	0000                	unimp
+   10a9c:	ffec                	.2byte	0xffec
+   10a9e:	0015000f          	.4byte	0x15000f
+   10aa2:	0000                	unimp
+   10aa4:	000d                	c.nop	3
+   10aa6:	0000                	unimp
+   10aa8:	ffc6                	.2byte	0xffc6
+   10aaa:	000f000f          	.4byte	0xf000f
+   10aae:	0000                	unimp
+   10ab0:	000d                	c.nop	3
+   10ab2:	0000                	unimp
+   10ab4:	fff0                	.2byte	0xfff0
+   10ab6:	ffbb000f          	.4byte	0xffbb000f
+   10aba:	0018000f          	.4byte	0x18000f
+   10abe:	0000                	unimp
+   10ac0:	ffea                	.2byte	0xffea
+   10ac2:	0013000f          	.4byte	0x13000f
+   10ac6:	0000                	unimp
+   10ac8:	ffff                	.2byte	0xffff
+   10aca:	000c000f          	.4byte	0xc000f
+   10ace:	0000                	unimp
+   10ad0:	0036                	c.slli	zero,0xd
+   10ad2:	0000                	unimp
+   10ad4:	ffe5                	bnez	a5,10acc <cnn_weights+0x6f4>
+   10ad6:	0001000f          	.4byte	0x1000f
+   10ada:	0000                	unimp
+   10adc:	ffff                	.2byte	0xffff
+   10ade:	ffc5000f          	.4byte	0xffc5000f
+   10ae2:	000b000f          	.4byte	0xb000f
+   10ae6:	0000                	unimp
+   10ae8:	fe02                	.2byte	0xfe02
+   10aea:	ff83000f          	.4byte	0xff83000f
+   10aee:	01d6000f          	.4byte	0x1d6000f
+   10af2:	0000                	unimp
+   10af4:	ff29                	bnez	a4,10a4e <cnn_weights+0x676>
+   10af6:	fd58000f          	.4byte	0xfd58000f
+   10afa:	0255000f          	.4byte	0x255000f
+	...
+
+00010b00 <cnn_sample>:
+   10b00:	0101                	addi	sp,sp,0
+   10b02:	0101                	addi	sp,sp,0
+   10b04:	0101                	addi	sp,sp,0
+   10b06:	0101                	addi	sp,sp,0
+   10b08:	0101                	addi	sp,sp,0
+	...
+   10b42:	0000                	unimp
+   10b44:	00ff                	.2byte	0xff
+   10b46:	0100                	addi	s0,sp,128
+   10b48:	08060503          	lb	a0,128(a2)
+   10b4c:	0808                	addi	a0,sp,16
+   10b4e:	03040607          	.4byte	0x3040607
+   10b52:	ff010203          	lb	tp,-16(sp)
+   10b56:	fbfd                	bnez	a5,10b4c <cnn_sample+0x4c>
+   10b58:	f7f9                	bnez	a5,10b26 <cnn_sample+0x26>
+   10b5a:	f3f5                	bnez	a5,10b3e <cnn_sample+0x3e>
+   10b5c:	eff1                	bnez	a5,10c38 <names.0+0x70>
+   10b5e:	ebed                	bnez	a5,10c50 <names.0+0x88>
+   10b60:	e7e9                	bnez	a5,10c2a <names.0+0x62>
+   10b62:	e4e5                	bnez	s1,10c4a <names.0+0x82>
+   10b64:	e1e2                	.2byte	0xe1e2
+   10b66:	dfe0                	sw	s0,124(a5)
+   10b68:	dedf dede dddd      	.byte	0xdf, 0xde, 0xde, 0xde, 0xdd, 0xdd
+   10b6e:	dddd                	beqz	a1,10b2c <cnn_sample+0x2c>
+   10b70:	dddd                	beqz	a1,10b2e <cnn_sample+0x2e>
+   10b72:	dddd                	beqz	a1,10b30 <cnn_sample+0x30>
+   10b74:	dede                	sw	s7,124(sp)
+   10b76:	e0df e2e1 e6e4      	.byte	0xdf, 0xe0, 0xe1, 0xe2, 0xe4, 0xe6
+   10b7c:	ece9                	bnez	s1,10c56 <names.0+0x8e>
+   10b7e:	f1ee                	.2byte	0xf1ee
+   10b80:	f6f4                	.2byte	0xf6f4
+   10b82:	fbf9                	bnez	a5,10b58 <cnn_sample+0x58>
+   10b84:	fffd                	bnez	a5,10b82 <cnn_sample+0x82>
+   10b86:	0301                	addi	t1,t1,0 # ffff9000 <__global_pointer$+0xfffe7c20>
+   10b88:	0605                	addi	a2,a2,1
+   10b8a:	0a090807          	.4byte	0xa090807
+   10b8e:	0b0a                	slli	s6,s6,0x2
+   10b90:	0c0c0b0b          	.4byte	0xc0c0b0b
+   10b94:	0d0c                	addi	a1,sp,656
+   10b96:	0d0d                	addi	s10,s10,3
+   10b98:	0e0d                	addi	t3,t3,3 # 18003 <__global_pointer$+0x6c23>
+   10b9a:	0e0e                	slli	t3,t3,0x3
+   10b9c:	0f0e                	slli	t5,t5,0x3
+   10b9e:	0f0f0f0f          	.4byte	0xf0f0f0f
+   10ba2:	1010100f          	.4byte	0x1010100f
+   10ba6:	1010                	addi	a2,sp,32
+   10ba8:	1111                	addi	sp,sp,-28
+   10baa:	1111                	addi	sp,sp,-28
+   10bac:	1212                	slli	tp,tp,0x24
+   10bae:	1312                	slli	t1,t1,0x24
+   10bb0:	14141313          	.4byte	0x14141313
+   10bb4:	1515                	addi	a0,a0,-27 # 1afe5 <__global_pointer$+0x9c05>
+   10bb6:	1515                	addi	a0,a0,-27
+   10bb8:	1615                	addi	a2,a2,-27
+   10bba:	1616                	slli	a2,a2,0x25
+   10bbc:	1616                	slli	a2,a2,0x25
+   10bbe:	1616                	slli	a2,a2,0x25
+   10bc0:	1616                	slli	a2,a2,0x25
+   10bc2:	1516                	slli	a0,a0,0x25
+   10bc4:	1515                	addi	a0,a0,-27
+   10bc6:	1414                	addi	a3,sp,544
+
+00010bc8 <names.0>:
+   10bc8:	0330                	addi	a2,sp,392
+   10bca:	0001                	nop
+   10bcc:	0380                	addi	s0,sp,448
+   10bce:	0001                	nop
+   10bd0:	0394                	addi	a3,sp,448
+   10bd2:	0001                	nop
+   10bd4:	03b0                	addi	a2,sp,456
+   10bd6:	0001                	nop
+   10bd8:	03b8                	addi	a4,sp,456
+   10bda:	0001                	nop
+   10bdc:	03d4                	addi	a3,sp,452
+   10bde:	0001                	nop
+
+Disassembly of section .riscv.attributes:
+
+00000000 <.riscv.attributes>:
+   0:	2e41                	jal	390 <_prog_start-0xfc70>
+   2:	0000                	unimp
+   4:	7200                	.2byte	0x7200
+   6:	7369                	lui	t1,0xffffa
+   8:	01007663          	bgeu	zero,a6,14 <_prog_start-0xffec>
+   c:	0024                	addi	s1,sp,8
+   e:	0000                	unimp
+  10:	1004                	addi	s1,sp,32
+  12:	7205                	lui	tp,0xfffe1
+  14:	3376                	.2byte	0x3376
+  16:	6932                	.2byte	0x6932
+  18:	7032                	.2byte	0x7032
+  1a:	5f30                	lw	a2,120(a4)
+  1c:	326d                	jal	fffff9c6 <__global_pointer$+0xfffee5e6>
+  1e:	3070                	.2byte	0x3070
+  20:	615f 7032 5f30      	.byte	0x5f, 0x61, 0x32, 0x70, 0x30, 0x5f
+  26:	30703263          	.4byte	0x30703263
+  2a:	0800                	addi	s0,sp,16
+  2c:	0a01                	addi	s4,s4,0
+  2e:	0b              	Address 0x000000000000002e is out of bounds.
+

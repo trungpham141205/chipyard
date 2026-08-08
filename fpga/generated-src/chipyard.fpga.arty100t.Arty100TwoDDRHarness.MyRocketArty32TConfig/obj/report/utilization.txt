@@ -1,0 +1,799 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date         : Mon Aug  3 23:13:48 2026
+| Host         : trungp1412 running 64-bit Red Hat Enterprise Linux 10.2 (Coughlan)"
+RELEASE_TYPE=stable
+| Command      : report_utilization -hierarchical -file /home/trungpham/PROJECT/US/chipyard/RISC-V-Demo/fpga/generated-src/chipyard.fpga.arty100t.Arty100TwoDDRHarness.MyRocketArty32TConfig/obj/report/utilization.txt
+| Design       : Arty100TwoDDRHarness
+| Device       : xc7a100tcsg324-1
+| Speed File   : -1
+| Design State : Physopt postRoute
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++----------------------------------------+-----------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+|                Instance                |            Module           | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++----------------------------------------+-----------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+| Arty100TwoDDRHarness                   |                       (top) |      20024 |      19373 |     554 |   97 | 16607 |      5 |     16 |        218 |
+|   (Arty100TwoDDRHarness)               |                       (top) |          0 |          0 |       0 |    0 |    30 |      0 |      0 |          0 |
+|   chiptop0                             |                     ChipTop |      20017 |      19366 |     554 |   97 | 16557 |      5 |     16 |        218 |
+|     system                             |                  DigitalTop |      20014 |      19363 |     554 |   97 | 16551 |      5 |     16 |        218 |
+|       uartClockDomainWrapper           |           ClockSinkDomain_2 |         98 |         86 |      12 |    0 |   109 |      0 |      0 |          0 |
+|         uart_0                         |                      TLUART |         98 |         86 |      12 |    0 |   109 |      0 |      0 |          0 |
+|       bootROMDomainWrapper             |           ClockSinkDomain_1 |        835 |        835 |       0 |    0 |     0 |      0 |      0 |          0 |
+|         bootrom                        |                       TLROM |        835 |        835 |       0 |    0 |     0 |      0 |      0 |          0 |
+|       clint                            |                       CLINT |         60 |         60 |       0 |    0 |   129 |      0 |      0 |          0 |
+|       cnn                              |                       CNNTL |       9509 |       9389 |      48 |   72 | 11176 |      0 |     15 |        215 |
+|         impl                           |      CNNAcceleratorBlackBox |       9509 |       9389 |      48 |   72 | 11176 |      0 |     15 |        215 |
+|           (impl)                       |      CNNAcceleratorBlackBox |        133 |         85 |      48 |    0 |    77 |      0 |      0 |          0 |
+|           cnn                          |              CNN_System_Top |       9378 |       9306 |       0 |   72 | 11099 |      0 |     15 |        215 |
+|             u_argmax                   |                    Argmax_6 |         59 |         59 |       0 |    0 |    54 |      0 |      0 |          0 |
+|             u_controller               |       CNN_Global_Controller |        227 |        227 |       0 |    0 |    60 |      0 |      0 |          0 |
+|             u_dense1                   |             Dense_Layer_TOP |        256 |        256 |       0 |    0 |  1364 |      0 |      0 |         40 |
+|               (u_dense1)               |             Dense_Layer_TOP |          0 |          0 |       0 |    0 |   908 |      0 |      0 |          0 |
+|               n0                       |                dense_neuron |         21 |         21 |       0 |    0 |    57 |      0 |      0 |          5 |
+|                 (n0)                   |                dense_neuron |         21 |         21 |       0 |    0 |    57 |      0 |      0 |          3 |
+|               n1                       |            dense_neuron_303 |         21 |         21 |       0 |    0 |    57 |      0 |      0 |          5 |
+|                 (n1)                   |            dense_neuron_303 |         21 |         21 |       0 |    0 |    57 |      0 |      0 |          3 |
+|               n2                       |            dense_neuron_304 |         21 |         21 |       0 |    0 |    57 |      0 |      0 |          5 |
+|                 (n2)                   |            dense_neuron_304 |         21 |         21 |       0 |    0 |    57 |      0 |      0 |          3 |
+|               n3                       |            dense_neuron_305 |         21 |         21 |       0 |    0 |    57 |      0 |      0 |          5 |
+|                 (n3)                   |            dense_neuron_305 |         21 |         21 |       0 |    0 |    57 |      0 |      0 |          3 |
+|               n4                       |            dense_neuron_306 |         21 |         21 |       0 |    0 |    57 |      0 |      0 |          5 |
+|                 (n4)                   |            dense_neuron_306 |         21 |         21 |       0 |    0 |    57 |      0 |      0 |          3 |
+|               n5                       |            dense_neuron_307 |         21 |         21 |       0 |    0 |    57 |      0 |      0 |          5 |
+|                 (n5)                   |            dense_neuron_307 |         21 |         21 |       0 |    0 |    57 |      0 |      0 |          3 |
+|               n6                       |            dense_neuron_308 |         21 |         21 |       0 |    0 |    57 |      0 |      0 |          5 |
+|                 (n6)                   |            dense_neuron_308 |         21 |         21 |       0 |    0 |    57 |      0 |      0 |          3 |
+|               n7                       |            dense_neuron_309 |         21 |         21 |       0 |    0 |    57 |      0 |      0 |          5 |
+|                 (n7)                   |            dense_neuron_309 |         21 |         21 |       0 |    0 |    57 |      0 |      0 |          3 |
+|             u_dense2                   |           Dense_Layer_2_TOP |        309 |        237 |       0 |   72 |  1386 |      0 |      0 |         66 |
+|               (u_dense2)               |           Dense_Layer_2_TOP |         21 |         21 |       0 |    0 |  1164 |      0 |      0 |          0 |
+|             u_gap                      |             Global_Avg_Pool |          6 |          6 |       0 |    0 |    98 |      0 |      0 |          0 |
+|             u_layer0                   |                 Conv1d0_TOP |       2991 |       2991 |       0 |    0 |  2509 |      0 |      0 |          0 |
+|               u_conv                   |                   Conv1_Top |       2868 |       2868 |       0 |    0 |  2401 |      0 |      0 |          0 |
+|                 (u_conv)               |                   Conv1_Top |        395 |        395 |       0 |    0 |   945 |      0 |      0 |          0 |
+|                 pe0_0                  |                   pe_direct |        176 |        176 |       0 |    0 |    64 |      0 |      0 |          0 |
+|                 pe0_1                  |               pe_direct_242 |        176 |        176 |       0 |    0 |    64 |      0 |      0 |          0 |
+|                 pe0_2                  |               pe_direct_243 |        176 |        176 |       0 |    0 |    64 |      0 |      0 |          0 |
+|                 pe0_3                  |               pe_direct_244 |        176 |        176 |       0 |    0 |    64 |      0 |      0 |          0 |
+|                 pe0_4                  |               pe_direct_245 |        176 |        176 |       0 |    0 |    64 |      0 |      0 |          0 |
+|                 pe0_5                  |               pe_direct_246 |        176 |        176 |       0 |    0 |    64 |      0 |      0 |          0 |
+|                 pe0_6                  |               pe_direct_247 |        175 |        175 |       0 |    0 |    64 |      0 |      0 |          0 |
+|                 pe1_0                  |               pe_direct_248 |         69 |         69 |       0 |    0 |    48 |      0 |      0 |          0 |
+|                 pe1_1                  |               pe_direct_249 |         69 |         69 |       0 |    0 |    48 |      0 |      0 |          0 |
+|                 pe1_2                  |               pe_direct_250 |         69 |         69 |       0 |    0 |    48 |      0 |      0 |          0 |
+|                 pe1_3                  |               pe_direct_251 |         69 |         69 |       0 |    0 |    48 |      0 |      0 |          0 |
+|                 pe1_4                  |               pe_direct_252 |         69 |         69 |       0 |    0 |    48 |      0 |      0 |          0 |
+|                 pe1_5                  |               pe_direct_253 |         69 |         69 |       0 |    0 |    48 |      0 |      0 |          0 |
+|                 pe1_6                  |               pe_direct_254 |         69 |         69 |       0 |    0 |    48 |      0 |      0 |          0 |
+|                 pe2_0                  |               pe_direct_255 |         68 |         68 |       0 |    0 |    48 |      0 |      0 |          0 |
+|                 pe2_1                  |               pe_direct_256 |         69 |         69 |       0 |    0 |    48 |      0 |      0 |          0 |
+|                 pe2_2                  |               pe_direct_257 |         69 |         69 |       0 |    0 |    48 |      0 |      0 |          0 |
+|                 pe2_3                  |               pe_direct_258 |         69 |         69 |       0 |    0 |    48 |      0 |      0 |          0 |
+|                 pe2_4                  |               pe_direct_259 |         69 |         69 |       0 |    0 |    48 |      0 |      0 |          0 |
+|                 pe2_5                  |               pe_direct_260 |         69 |         69 |       0 |    0 |    48 |      0 |      0 |          0 |
+|                 pe2_6                  |               pe_direct_261 |         69 |         69 |       0 |    0 |    48 |      0 |      0 |          0 |
+|                 pe3_0                  |               pe_direct_262 |         69 |         69 |       0 |    0 |    48 |      0 |      0 |          0 |
+|                 pe3_1                  |               pe_direct_263 |         69 |         69 |       0 |    0 |    48 |      0 |      0 |          0 |
+|                 pe3_2                  |               pe_direct_264 |         69 |         69 |       0 |    0 |    48 |      0 |      0 |          0 |
+|                 pe3_3                  |               pe_direct_265 |         69 |         69 |       0 |    0 |    48 |      0 |      0 |          0 |
+|                 pe3_4                  |               pe_direct_266 |         69 |         69 |       0 |    0 |    48 |      0 |      0 |          0 |
+|                 pe3_5                  |               pe_direct_267 |         69 |         69 |       0 |    0 |    48 |      0 |      0 |          0 |
+|                 pe3_6                  |               pe_direct_268 |         69 |         69 |       0 |    0 |    48 |      0 |      0 |          0 |
+|             u_layer_reuse              |           Conv1d_Layer2_TOP |       5443 |       5443 |       0 |    0 |  5612 |      0 |      0 |        109 |
+|               (u_layer_reuse)          |           Conv1d_Layer2_TOP |          0 |          0 |       0 |    0 |   118 |      0 |      0 |          0 |
+|               u_conv2                  |                   Conv2_Top |       5294 |       5294 |       0 |    0 |  5385 |      0 |      0 |        109 |
+|                 (u_conv2)              |                   Conv2_Top |        845 |        845 |       0 |    0 |  3489 |      0 |      0 |         66 |
+|                 pe0_k1_c2              |         pe_direct_conv2_164 |         86 |         86 |       0 |    0 |    24 |      0 |      0 |          1 |
+|                 pe0_k1_c3              |         pe_direct_conv2_165 |         86 |         86 |       0 |    0 |    24 |      0 |      0 |          0 |
+|                 pe0_k2_c2              |         pe_direct_conv2_167 |         86 |         86 |       0 |    0 |    24 |      0 |      0 |          1 |
+|                 pe0_k2_c3              |         pe_direct_conv2_168 |         86 |         86 |       0 |    0 |    24 |      0 |      0 |          0 |
+|                 pe0_k3_c2              |         pe_direct_conv2_170 |         86 |         86 |       0 |    0 |    24 |      0 |      0 |          1 |
+|                 pe0_k3_c3              |         pe_direct_conv2_171 |         86 |         86 |       0 |    0 |    24 |      0 |      0 |          0 |
+|                 pe0_k4_c2              |         pe_direct_conv2_173 |         86 |         86 |       0 |    0 |    24 |      0 |      0 |          1 |
+|                 pe0_k4_c3              |         pe_direct_conv2_174 |         86 |         86 |       0 |    0 |    24 |      0 |      0 |          0 |
+|                 pe0_k5_c2              |         pe_direct_conv2_176 |         86 |         86 |       0 |    0 |    24 |      0 |      0 |          1 |
+|                 pe0_k5_c3              |         pe_direct_conv2_177 |         86 |         86 |       0 |    0 |    24 |      0 |      0 |          0 |
+|                 pe0_k6_c2              |         pe_direct_conv2_179 |         86 |         86 |       0 |    0 |    24 |      0 |      0 |          1 |
+|                 pe0_k6_c3              |         pe_direct_conv2_180 |         86 |         86 |       0 |    0 |    24 |      0 |      0 |          0 |
+|                 pe2_k1_c2              |         pe_direct_conv2_198 |        133 |        133 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe2_k1_c3              |         pe_direct_conv2_199 |        133 |        133 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe2_k2_c2              |         pe_direct_conv2_201 |        133 |        133 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe2_k2_c3              |         pe_direct_conv2_202 |        133 |        133 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe2_k3_c2              |         pe_direct_conv2_204 |        133 |        133 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe2_k3_c3              |         pe_direct_conv2_205 |        133 |        133 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe2_k4_c2              |         pe_direct_conv2_207 |        134 |        134 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe2_k4_c3              |         pe_direct_conv2_208 |        135 |        135 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe2_k5_c2              |         pe_direct_conv2_210 |        133 |        133 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe2_k5_c3              |         pe_direct_conv2_211 |        133 |        133 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe2_k6_c2              |         pe_direct_conv2_213 |        133 |        133 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe2_k6_c3              |         pe_direct_conv2_214 |        133 |        133 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe3_k0_c2              |         pe_direct_conv2_216 |        133 |        133 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe3_k0_c3              |         pe_direct_conv2_217 |        133 |        133 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe3_k1_c2              |         pe_direct_conv2_219 |        133 |        133 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe3_k1_c3              |         pe_direct_conv2_220 |        133 |        133 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe3_k2_c2              |         pe_direct_conv2_222 |        133 |        133 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe3_k2_c3              |         pe_direct_conv2_223 |        133 |        133 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe3_k3_c2              |         pe_direct_conv2_225 |        133 |        133 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe3_k3_c3              |         pe_direct_conv2_226 |        133 |        133 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe3_k4_c2              |         pe_direct_conv2_228 |        134 |        134 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe3_k4_c3              |         pe_direct_conv2_229 |        135 |        135 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe3_k5_c2              |         pe_direct_conv2_231 |        133 |        133 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe3_k5_c3              |         pe_direct_conv2_232 |        133 |        133 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe3_k6_c2              |         pe_direct_conv2_234 |        133 |        133 |       0 |    0 |    60 |      0 |      0 |          0 |
+|                 pe3_k6_c3              |         pe_direct_conv2_235 |        133 |        133 |       0 |    0 |    60 |      0 |      0 |          0 |
+|       dtm                              |    DebugTransportModuleJTAG |        113 |        113 |       0 |    0 |   167 |      0 |      0 |          0 |
+|         tapIO_controllerInternal       |           JtagTapController |         88 |         88 |       0 |    0 |    15 |      0 |      0 |          0 |
+|           stateMachine                 |            JtagStateMachine |         83 |         83 |       0 |    0 |     4 |      0 |      0 |          0 |
+|       gpioClockDomainWrapper           |           ClockSinkDomain_3 |        269 |        245 |       0 |   24 |   456 |      0 |      0 |          0 |
+|         gpio_0                         |                      TLGPIO |        269 |        245 |       0 |   24 |   456 |      0 |      0 |          0 |
+|           (gpio_0)                     |                      TLGPIO |         96 |         96 |       0 |    0 |   336 |      0 |      0 |          0 |
+|           intsource                    |     IntSyncCrossingSource_8 |         72 |         72 |       0 |    0 |    24 |      0 |      0 |          0 |
+|             reg_0                      | AsyncResetRegVec_w24_i0_111 |         72 |         72 |       0 |    0 |    24 |      0 |      0 |          0 |
+|       plicDomainWrapper                |             ClockSinkDomain |        464 |        464 |       0 |    0 |   231 |      0 |      0 |          0 |
+|         plic                           |                      TLPLIC |        464 |        464 |       0 |    0 |   231 |      0 |      0 |          0 |
+|           (plic)                       |                      TLPLIC |        210 |        210 |       0 |    0 |   141 |      0 |      0 |          0 |
+|           out_back                     |                    Queue_15 |        254 |        254 |       0 |    0 |    64 |      0 |      0 |          0 |
+|             ram_ext                    |               ram_combMem_5 |        254 |        254 |       0 |    0 |    63 |      0 |      0 |          0 |
+|       spiClockDomainWrapper            |           ClockSinkDomain_4 |        230 |        218 |      12 |    0 |   185 |      0 |      0 |          0 |
+|         spi_0                          |                       TLSPI |        230 |        218 |      12 |    0 |   185 |      0 |      0 |          0 |
+|           (spi_0)                      |                       TLSPI |          8 |          8 |       0 |    0 |    85 |      0 |      0 |          0 |
+|           mac                          |                    SPIMedia |        179 |        179 |       0 |    0 |    82 |      0 |      0 |          0 |
+|             phy                        |                 SPIPhysical |        178 |        178 |       0 |    0 |    75 |      0 |      0 |          0 |
+|       subsystem_cbus                   |              PeripheryBus_1 |       1870 |       1738 |     132 |    0 |   445 |      0 |      0 |          0 |
+|         atomics                        |          TLAtomicAutomata_1 |        231 |        231 |       0 |    0 |   139 |      0 |      0 |          0 |
+|         buffer                         |               TLBuffer_4_66 |        320 |        234 |      86 |    0 |     6 |      0 |      0 |          0 |
+|           bundleIn_0_d_q               |                  Queue_5_71 |         78 |         46 |      32 |    0 |     3 |      0 |      0 |          0 |
+|             ram_ext                    |            ram_combMem_1_74 |         61 |         29 |      32 |    0 |     0 |      0 |      0 |          0 |
+|           x1_a_q                       |                  Queue_4_72 |        243 |        189 |      54 |    0 |     3 |      0 |      0 |          0 |
+|             ram_ext                    |            ram_combMem_8_73 |        239 |        185 |      54 |    0 |     0 |      0 |      0 |          0 |
+|         coupler_to_bootrom             |    TLInterconnectCoupler_14 |         95 |         95 |       0 |    0 |    30 |      0 |      0 |          0 |
+|           fragmenter                   |              TLFragmenter_8 |         95 |         95 |       0 |    0 |    30 |      0 |      0 |          0 |
+|             repeater                   |                  Repeater_8 |         91 |         91 |       0 |    0 |    19 |      0 |      0 |          0 |
+|         coupler_to_clint               |    TLInterconnectCoupler_11 |        141 |        141 |       0 |    0 |    33 |      0 |      0 |          0 |
+|           fragmenter                   |              TLFragmenter_6 |        141 |        141 |       0 |    0 |    33 |      0 |      0 |          0 |
+|             repeater                   |                  Repeater_6 |        136 |        136 |       0 |    0 |    22 |      0 |      0 |          0 |
+|         coupler_to_debug               |    TLInterconnectCoupler_13 |        590 |        590 |       0 |    0 |    29 |      0 |      0 |          0 |
+|           fragmenter                   |              TLFragmenter_7 |        590 |        590 |       0 |    0 |    29 |      0 |      0 |          0 |
+|             repeater                   |                  Repeater_7 |        586 |        586 |       0 |    0 |    18 |      0 |      0 |          0 |
+|         coupler_to_prci_ctrl           |    TLInterconnectCoupler_15 |        225 |        197 |      28 |    0 |   104 |      0 |      0 |          0 |
+|           buffer                       |                  TLBuffer_7 |         50 |         22 |      28 |    0 |     6 |      0 |      0 |          0 |
+|           fixer                        |               TLFIFOFixer_3 |         59 |         59 |       0 |    0 |    66 |      0 |      0 |          0 |
+|           fragmenter                   |              TLFragmenter_9 |        118 |        118 |       0 |    0 |    32 |      0 |      0 |          0 |
+|             repeater                   |                  Repeater_9 |        114 |        114 |       0 |    0 |    19 |      0 |      0 |          0 |
+|         out_xbar                       |                    TLXbar_5 |        141 |        141 |       0 |    0 |    26 |      0 |      0 |          0 |
+|         wrapped_error_device           |          ErrorDeviceWrapper |         95 |         77 |      18 |    0 |    35 |      0 |      0 |          0 |
+|           buffer                       |                  TLBuffer_5 |         51 |         33 |      18 |    0 |     6 |      0 |      0 |          0 |
+|       subsystem_pbus                   |                PeripheryBus |       1023 |        883 |     140 |    0 |   311 |      0 |      0 |          0 |
+|         out_xbar                       |                    TLXbar_2 |         96 |         96 |       0 |    0 |    14 |      0 |      0 |          0 |
+|         atomics                        |            TLAtomicAutomata |        213 |        213 |       0 |    0 |   108 |      0 |      0 |          0 |
+|         buffer                         |                  TLBuffer_1 |        241 |        173 |      68 |    0 |     6 |      0 |      0 |          0 |
+|           x1_a_q                       |                    Queue_63 |        199 |        159 |      40 |    0 |     3 |      0 |      0 |          0 |
+|             ram_ext                    |            ram_combMem_6_64 |        197 |        157 |      40 |    0 |     0 |      0 |      0 |          0 |
+|         buffer_1                       |               TLBuffer_1_50 |         93 |         21 |      72 |    0 |     6 |      0 |      0 |          0 |
+|           x1_a_q                       |                       Queue |         56 |         12 |      44 |    0 |     3 |      0 |      0 |          0 |
+|             ram_ext                    |            ram_combMem_6_60 |         55 |         11 |      44 |    0 |     0 |      0 |      0 |          0 |
+|         coupler_to_cnnaccelerator      |     TLInterconnectCoupler_8 |         67 |         67 |       0 |    0 |    29 |      0 |      0 |          0 |
+|           fragmenter                   |           TLFragmenter_1_57 |         67 |         67 |       0 |    0 |    29 |      0 |      0 |          0 |
+|             repeater                   |               Repeater_1_58 |         64 |         64 |       0 |    0 |    18 |      0 |      0 |          0 |
+|         coupler_to_device_named_gpio_0 |     TLInterconnectCoupler_5 |         80 |         80 |       0 |    0 |    29 |      0 |      0 |          0 |
+|           fragmenter                   |           TLFragmenter_1_55 |         80 |         80 |       0 |    0 |    29 |      0 |      0 |          0 |
+|             repeater                   |               Repeater_1_56 |         77 |         77 |       0 |    0 |    18 |      0 |      0 |          0 |
+|         coupler_to_device_named_spi_0  |  TLInterconnectCoupler_5_51 |        114 |        114 |       0 |    0 |    29 |      0 |      0 |          0 |
+|           fragmenter                   |           TLFragmenter_1_53 |        114 |        114 |       0 |    0 |    29 |      0 |      0 |          0 |
+|             repeater                   |               Repeater_1_54 |        111 |        111 |       0 |    0 |    18 |      0 |      0 |          0 |
+|         coupler_to_device_named_uart_0 |  TLInterconnectCoupler_5_52 |         80 |         80 |       0 |    0 |    29 |      0 |      0 |          0 |
+|           fragmenter                   |              TLFragmenter_1 |         80 |         80 |       0 |    0 |    29 |      0 |      0 |          0 |
+|             repeater                   |                  Repeater_1 |         77 |         77 |       0 |    0 |    18 |      0 |      0 |          0 |
+|       tile_prci_domain                 |              TilePRCIDomain |       4818 |       4607 |     210 |    1 |  2246 |      5 |      1 |          3 |
+|         (tile_prci_domain)             |              TilePRCIDomain |        428 |        428 |       0 |    0 |     0 |      0 |      0 |          0 |
+|         buffer                         |                  TLBuffer_4 |        134 |         48 |      86 |    0 |     6 |      0 |      0 |          0 |
+|           bundleIn_0_d_q               |                     Queue_5 |         59 |         27 |      32 |    0 |     3 |      0 |      0 |          0 |
+|             ram_ext                    |               ram_combMem_1 |         59 |         27 |      32 |    0 |     0 |      0 |      0 |          0 |
+|           x1_a_q                       |                     Queue_4 |         75 |         21 |      54 |    0 |     3 |      0 |      0 |          0 |
+|             ram_ext                    |               ram_combMem_8 |         72 |         18 |      54 |    0 |     0 |      0 |      0 |          0 |
+|         buffer_1                       |                 TLBuffer_11 |         90 |         10 |      80 |    0 |     6 |      0 |      0 |          0 |
+|           x1_a_q                       |                    Queue_13 |         54 |          2 |      52 |    0 |     3 |      0 |      0 |          0 |
+|             ram_ext                    |               ram_combMem_7 |         53 |          1 |      52 |    0 |     0 |      0 |      0 |          0 |
+|         tile_reset_domain_tile         |                  RocketTile |       4202 |       4158 |      44 |    0 |  2233 |      5 |      1 |          3 |
+|           frontend                     |                    Frontend |       1191 |       1191 |       0 |    0 |   507 |      1 |      1 |          0 |
+|             (frontend)                 |                    Frontend |        110 |        110 |       0 |    0 |    69 |      0 |      0 |          0 |
+|             (icache)                   |                      ICache |        106 |        106 |       0 |    0 |   108 |      0 |      0 |          0 |
+|             fq                         |                  ShiftQueue |        847 |        847 |       0 |    0 |   330 |      0 |      0 |          0 |
+|             tlb                        |                       TLB_1 |         96 |         96 |       0 |    0 |     0 |      0 |      0 |          0 |
+|               pmp                      |                  PMPChecker |         96 |         96 |       0 |    0 |     0 |      0 |      0 |          0 |
+|           core                         |                      Rocket |       2454 |       2410 |      44 |    0 |  1273 |      0 |      0 |          3 |
+|             (core)                     |                      Rocket |        421 |        421 |       0 |    0 |   438 |      0 |      0 |          0 |
+|             csr                        |                     CSRFile |       1488 |       1488 |       0 |    0 |   669 |      0 |      0 |          0 |
+|             div                        |                      MulDiv |        456 |        456 |       0 |    0 |   116 |      0 |      0 |          3 |
+|             ibuf                       |                        IBuf |         33 |         33 |       0 |    0 |    50 |      0 |      0 |          0 |
+|             rf_ext                     |                  rf_combMem |         59 |         15 |      44 |    0 |     0 |      0 |      0 |          0 |
+|           dcache                       |                      DCache |        538 |        538 |       0 |    0 |   266 |      4 |      0 |          0 |
+|             (dcache)                   |                      DCache |        454 |        454 |       0 |    0 |   266 |      0 |      0 |          0 |
+|             data                       |             DCacheDataArray |         86 |         86 |       0 |    0 |     0 |      4 |      0 |          0 |
+|               data_arrays_0            |               data_arrays_0 |         86 |         86 |       0 |    0 |     0 |      4 |      0 |          0 |
+|                 data_arrays_0_ext      |           data_arrays_0_ext |         86 |         86 |       0 |    0 |     0 |      4 |      0 |          0 |
+|           dtim_adapter                 |         ScratchpadSlavePort |         87 |         87 |       0 |    0 |   117 |      0 |      0 |          0 |
+|           fragmenter_1                 |             TLFragmenter_11 |         40 |         40 |       0 |    0 |    54 |      0 |      0 |          0 |
+|       tlDM                             |               TLDebugModule |        724 |        724 |       0 |    0 |  1083 |      0 |      0 |          0 |
+|         dmInner                        |     TLDebugModuleInnerAsync |        695 |        695 |       0 |    0 |   962 |      0 |      0 |          0 |
+|           (dmInner)                    |          TLDebugModuleInner |        451 |        451 |       0 |    0 |   852 |      0 |      0 |          0 |
+|           dmiXing                      |         TLAsyncCrossingSink |        227 |        227 |       0 |    0 |    96 |      0 |      0 |          0 |
+|             x1_a_sink                  |            AsyncQueueSink_1 |        220 |        220 |       0 |    0 |    45 |      0 |      0 |          0 |
+|               io_deq_bits_deq_bits_reg |        ClockCrossingReg_w55 |        219 |        219 |       0 |    0 |    40 |      0 |      0 |          0 |
+|         dmOuter                        |     TLDebugModuleOuterAsync |         29 |         29 |       0 |    0 |   121 |      0 |      0 |          0 |
+|           asource                      |       TLAsyncCrossingSource |          5 |          5 |       0 |    0 |    96 |      0 |      0 |          0 |
+|             bundleIn_0_d_sink          |              AsyncQueueSink |          5 |          5 |       0 |    0 |    51 |      0 |      0 |          0 |
++----------------------------------------+-----------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date         : Mon Aug  3 23:13:49 2026
+| Host         : trungp1412 running 64-bit Red Hat Enterprise Linux 10.2 (Coughlan)"
+RELEASE_TYPE=stable
+| Command      : report_clock_utilization -file /home/trungpham/PROJECT/US/chipyard/RISC-V-Demo/fpga/generated-src/chipyard.fpga.arty100t.Arty100TwoDDRHarness.MyRocketArty32TConfig/obj/report/utilization.txt -append
+| Design       : Arty100TwoDDRHarness
+| Device       : 7a100t-csg324
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Physopt postRoute
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Clock Utilization Report
+
+Table of Contents
+-----------------
+1. Clock Primitive Utilization
+2. Global Clock Resources
+3. Global Clock Source Details
+4. Clock Regions: Key Resource Utilization
+5. Clock Regions : Global Clock Summary
+6. Device Cell Placement Summary for Global Clock g0
+7. Device Cell Placement Summary for Global Clock g1
+8. Device Cell Placement Summary for Global Clock g2
+9. Clock Region Cell Placement per Global Clock: Region X0Y0
+10. Clock Region Cell Placement per Global Clock: Region X1Y0
+11. Clock Region Cell Placement per Global Clock: Region X0Y1
+12. Clock Region Cell Placement per Global Clock: Region X1Y1
+13. Clock Region Cell Placement per Global Clock: Region X0Y2
+14. Clock Region Cell Placement per Global Clock: Region X1Y2
+15. Clock Region Cell Placement per Global Clock: Region X0Y3
+16. Clock Region Cell Placement per Global Clock: Region X1Y3
+
+1. Clock Primitive Utilization
+------------------------------
+
++----------+------+-----------+-----+--------------+--------+
+| Type     | Used | Available | LOC | Clock Region | Pblock |
++----------+------+-----------+-----+--------------+--------+
+| BUFGCTRL |    3 |        32 |   0 |            0 |      0 |
+| BUFH     |    0 |        96 |   0 |            0 |      0 |
+| BUFIO    |    0 |        24 |   0 |            0 |      0 |
+| BUFMR    |    0 |        12 |   0 |            0 |      0 |
+| BUFR     |    0 |        24 |   0 |            0 |      0 |
+| MMCM     |    1 |         6 |   0 |            0 |      0 |
+| PLL      |    0 |         6 |   0 |            0 |      0 |
++----------+------+-----------+-----+--------------+--------+
+
+
+2. Global Clock Resources
+-------------------------
+
++-----------+-----------+-----------------+------------+----------------+--------------+-------------------+-------------+-----------------+--------------+------------------------+----------------------------------+-----------------------------------------------+
+| Global Id | Source Id | Driver Type/Pin | Constraint | Site           | Clock Region | Load Clock Region | Clock Loads | Non-Clock Loads | Clock Period | Clock                  | Driver Pin                       | Net                                           |
++-----------+-----------+-----------------+------------+----------------+--------------+-------------------+-------------+-----------------+--------------+------------------------+----------------------------------+-----------------------------------------------+
+| g0        | src0      | BUFG/O          | None       | BUFGCTRL_X0Y16 | n/a          |                 8 |       16879 |               0 |       20.000 | clk_out1_harnessSysPLL | harnessSysPLL/inst/clkout1_buf/O | harnessSysPLL/inst/clk_out1                   |
+| g1        | src1      | BUFG/O          | None       | BUFGCTRL_X0Y17 | n/a          |                 1 |         291 |               0 |      100.000 | JTCK                   | jtag_jtag_TCK_IBUF_BUFG_inst/O   | jtag_jtag_TCK_IBUF_BUFG                       |
+| g2        | src2      | BUFG/O          | None       | BUFGCTRL_X0Y18 | n/a          |                 1 |           1 |               0 |       10.000 | clkfbout_harnessSysPLL | harnessSysPLL/inst/clkf_buf/O    | harnessSysPLL/inst/clkfbout_buf_harnessSysPLL |
++-----------+-----------+-----------------+------------+----------------+--------------+-------------------+-------------+-----------------+--------------+------------------------+----------------------------------+-----------------------------------------------+
+* Clock Loads column represents cell count of net connects that connect to a clock pin. Internal cell leaf pins are not considered
+** Non-Clock Loads column represents cell count of non-clock pin loads
+
+
+3. Global Clock Source Details
+------------------------------
+
++-----------+-----------+---------------------+------------+-----------------+--------------+-------------+-----------------+---------------------+------------------------+-------------------------------------------+-------------------------------------------+
+| Source Id | Global Id | Driver Type/Pin     | Constraint | Site            | Clock Region | Clock Loads | Non-Clock Loads | Source Clock Period | Source Clock           | Driver Pin                                | Net                                       |
++-----------+-----------+---------------------+------------+-----------------+--------------+-------------+-----------------+---------------------+------------------------+-------------------------------------------+-------------------------------------------+
+| src0      | g0        | MMCME2_ADV/CLKOUT0  | None       | MMCME2_ADV_X1Y2 | X1Y2         |           1 |               0 |              20.000 | clk_out1_harnessSysPLL | harnessSysPLL/inst/mmcm_adv_inst/CLKOUT0  | harnessSysPLL/inst/clk_out1_harnessSysPLL |
+| src1      | g1        | IBUF/O              | IOB_X1Y124 | IOB_X1Y124      | X1Y2         |           1 |               0 |             100.000 | JTCK                   | jtag_jtag_TCK_IBUF_inst/O                 | jtag_jtag_TCK_IBUF                        |
+| src2      | g2        | MMCME2_ADV/CLKFBOUT | None       | MMCME2_ADV_X1Y2 | X1Y2         |           1 |               0 |              10.000 | clkfbout_harnessSysPLL | harnessSysPLL/inst/mmcm_adv_inst/CLKFBOUT | harnessSysPLL/inst/clkfbout_harnessSysPLL |
++-----------+-----------+---------------------+------------+-----------------+--------------+-------------+-----------------+---------------------+------------------------+-------------------------------------------+-------------------------------------------+
+* Clock Loads column represents cell count of net connects that connect to a clock pin. Internal cell leaf pins are not considered
+** Non-Clock Loads column represents cell count of non-clock pin loads
+
+
+4. Clock Regions: Key Resource Utilization
+------------------------------------------
+
++-------------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+--------------+
+|                   | Global Clock |     BUFRs    |    BUFMRs    |    BUFIOs    |     MMCM     |      PLL     |      GT      |      PCI     |    ILOGIC    |    OLOGIC    |      FF      |     LUTM     |    RAMB18    |    RAMB36    |    DSP48E2   |
++-------------------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+
+| Clock Region Name | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail | Used | Avail |
++-------------------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+
+| X0Y0              |    1 |    12 |    0 |     4 |    0 |     2 |    0 |     4 |    0 |     1 |    0 |     1 |    0 |     0 |    0 |     0 |    0 |    50 |    0 |    50 | 1177 |  2600 |  307 |   600 |    0 |    20 |    0 |    10 |   16 |    20 |
+| X1Y0              |    1 |    12 |    0 |     0 |    0 |     0 |    0 |     0 |    0 |     0 |    0 |     0 |    0 |     4 |    0 |     0 |    0 |     0 |    0 |     0 | 1011 |  1500 |  388 |   550 |    0 |    40 |    0 |    20 |   38 |    40 |
+| X0Y1              |    1 |    12 |    0 |     4 |    0 |     2 |    0 |     4 |    0 |     1 |    0 |     1 |    0 |     0 |    0 |     0 |    0 |    50 |    2 |    50 | 2393 |  2000 |  723 |   600 |    4 |    20 |    0 |    10 |   16 |    20 |
+| X1Y1              |    1 |    12 |    0 |     4 |    0 |     2 |    0 |     4 |    0 |     1 |    0 |     1 |    0 |     0 |    0 |     0 |    0 |    50 |    0 |    50 | 1058 |  1900 |  437 |   650 |    0 |    60 |    0 |    30 |   39 |    40 |
+| X0Y2              |    2 |    12 |    0 |     4 |    0 |     2 |    0 |     4 |    0 |     1 |    0 |     1 |    0 |     0 |    0 |     0 |    0 |    50 |    3 |    50 | 3692 |  2000 | 1016 |   600 |    2 |    20 |    0 |    10 |   19 |    20 |
+| X1Y2              |    2 |    12 |    0 |     4 |    0 |     2 |    0 |     4 |    1 |     1 |    0 |     1 |    0 |     0 |    0 |     0 |    0 |    50 |   14 |    50 | 1990 |  1900 |  876 |   650 |    0 |    60 |    0 |    30 |   36 |    40 |
+| X0Y3              |    1 |    12 |    0 |     4 |    0 |     2 |    0 |     4 |    0 |     1 |    0 |     1 |    0 |     0 |    0 |     0 |    0 |    50 |    9 |    50 | 4185 |  2600 |  945 |   600 |    1 |    20 |    5 |    10 |   19 |    20 |
+| X1Y3              |    1 |    12 |    0 |     0 |    0 |     0 |    0 |     0 |    0 |     0 |    0 |     0 |    0 |     4 |    0 |     1 |    0 |     0 |    0 |     0 | 1129 |  1350 |  617 |   500 |    0 |    30 |    0 |    15 |   35 |    40 |
++-------------------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+------+-------+
+* Global Clock column represents track count; while other columns represents cell counts
+
+
+5. Clock Regions : Global Clock Summary
+---------------------------------------
+
+All Modules
++----+----+----+
+|    | X0 | X1 |
++----+----+----+
+| Y3 |  0 |  0 |
+| Y2 |  0 |  0 |
+| Y1 |  0 |  0 |
+| Y0 |  0 |  0 |
++----+----+----+
+
+
+6. Device Cell Placement Summary for Global Clock g0
+----------------------------------------------------
+
++-----------+-----------------+-------------------+------------------------+-------------+----------------+-------------+----------+----------------+----------+-----------------------------+
+| Global Id | Driver Type/Pin | Driver Region (D) | Clock                  | Period (ns) | Waveform (ns)  | Slice Loads | IO Loads | Clocking Loads | GT Loads | Net                         |
++-----------+-----------------+-------------------+------------------------+-------------+----------------+-------------+----------+----------------+----------+-----------------------------+
+| g0        | BUFG/O          | n/a               | clk_out1_harnessSysPLL |      20.000 | {0.000 10.000} |       16728 |        0 |              0 |        0 | harnessSysPLL/inst/clk_out1 |
++-----------+-----------------+-------------------+------------------------+-------------+----------------+-------------+----------+----------------+----------+-----------------------------+
+* Slice Loads column represents load cell count of all cell types other than IO, GT and clock resources
+** IO Loads column represents load cell count of IO types
+*** Clocking Loads column represents load cell count that are clock resources (global clock buffer, MMCM, PLL, etc)
+**** GT Loads column represents load cell count of GT types
+
+
++----+-------+-------+-----------------------+
+|    | X0    | X1    | HORIZONTAL PROG DELAY |
++----+-------+-------+-----------------------+
+| Y3 |  4281 |  1227 |                     0 |
+| Y2 |  3428 |  2037 |                     0 |
+| Y1 |  2416 |  1097 |                     0 |
+| Y0 |  1193 |  1049 |                     0 |
++----+-------+-------+-----------------------+
+
+
+7. Device Cell Placement Summary for Global Clock g1
+----------------------------------------------------
+
++-----------+-----------------+-------------------+-------+-------------+----------------+-------------+----------+----------------+----------+-------------------------+
+| Global Id | Driver Type/Pin | Driver Region (D) | Clock | Period (ns) | Waveform (ns)  | Slice Loads | IO Loads | Clocking Loads | GT Loads | Net                     |
++-----------+-----------------+-------------------+-------+-------------+----------------+-------------+----------+----------------+----------+-------------------------+
+| g1        | BUFG/O          | n/a               | JTCK  |     100.000 | {0.000 50.000} |         291 |        0 |              0 |        0 | jtag_jtag_TCK_IBUF_BUFG |
++-----------+-----------------+-------------------+-------+-------------+----------------+-------------+----------+----------------+----------+-------------------------+
+* Slice Loads column represents load cell count of all cell types other than IO, GT and clock resources
+** IO Loads column represents load cell count of IO types
+*** Clocking Loads column represents load cell count that are clock resources (global clock buffer, MMCM, PLL, etc)
+**** GT Loads column represents load cell count of GT types
+
+
++----+------+----+-----------------------+
+|    | X0   | X1 | HORIZONTAL PROG DELAY |
++----+------+----+-----------------------+
+| Y3 |    0 |  0 |                     - |
+| Y2 |  291 |  0 |                     0 |
+| Y1 |    0 |  0 |                     - |
+| Y0 |    0 |  0 |                     - |
++----+------+----+-----------------------+
+
+
+8. Device Cell Placement Summary for Global Clock g2
+----------------------------------------------------
+
++-----------+-----------------+-------------------+------------------------+-------------+---------------+-------------+----------+----------------+----------+-----------------------------------------------+
+| Global Id | Driver Type/Pin | Driver Region (D) | Clock                  | Period (ns) | Waveform (ns) | Slice Loads | IO Loads | Clocking Loads | GT Loads | Net                                           |
++-----------+-----------------+-------------------+------------------------+-------------+---------------+-------------+----------+----------------+----------+-----------------------------------------------+
+| g2        | BUFG/O          | n/a               | clkfbout_harnessSysPLL |      10.000 | {0.000 5.000} |           0 |        0 |              1 |        0 | harnessSysPLL/inst/clkfbout_buf_harnessSysPLL |
++-----------+-----------------+-------------------+------------------------+-------------+---------------+-------------+----------+----------------+----------+-----------------------------------------------+
+* Slice Loads column represents load cell count of all cell types other than IO, GT and clock resources
+** IO Loads column represents load cell count of IO types
+*** Clocking Loads column represents load cell count that are clock resources (global clock buffer, MMCM, PLL, etc)
+**** GT Loads column represents load cell count of GT types
+
+
++----+----+----+-----------------------+
+|    | X0 | X1 | HORIZONTAL PROG DELAY |
++----+----+----+-----------------------+
+| Y3 |  0 |  0 |                     - |
+| Y2 |  0 |  1 |                     0 |
+| Y1 |  0 |  0 |                     - |
+| Y0 |  0 |  0 |                     - |
++----+----+----+-----------------------+
+
+
+9. Clock Region Cell Placement per Global Clock: Region X0Y0
+------------------------------------------------------------
+
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------+
+| Global Id | Track | Driver Type/Pin | Constraint | Clock Loads | Non-Clock Loads | FF   | Memory LUTs | RAMB | DSP | GT | MMCM | PLL | Hard IP | Net                         |
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------+
+| g0        | n/a   | BUFG/O          | None       |        1193 |               0 | 1177 |           0 |    0 |  16 |  0 |    0 |   0 |       0 | harnessSysPLL/inst/clk_out1 |
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------+
+* Clock Loads column represents cell count of net connects that connect to a clock pin. Internal cell leaf pins are not considered
+** Non-Clock Loads column represents cell count of non-clock pin loads
+*** Columns FF, LUTRAM, RAMB through 'Hard IP' represents load cell counts
+
+
+10. Clock Region Cell Placement per Global Clock: Region X1Y0
+-------------------------------------------------------------
+
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------+
+| Global Id | Track | Driver Type/Pin | Constraint | Clock Loads | Non-Clock Loads | FF   | Memory LUTs | RAMB | DSP | GT | MMCM | PLL | Hard IP | Net                         |
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------+
+| g0        | n/a   | BUFG/O          | None       |        1049 |               0 | 1011 |           0 |    0 |  38 |  0 |    0 |   0 |       0 | harnessSysPLL/inst/clk_out1 |
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------+
+* Clock Loads column represents cell count of net connects that connect to a clock pin. Internal cell leaf pins are not considered
+** Non-Clock Loads column represents cell count of non-clock pin loads
+*** Columns FF, LUTRAM, RAMB through 'Hard IP' represents load cell counts
+
+
+11. Clock Region Cell Placement per Global Clock: Region X0Y1
+-------------------------------------------------------------
+
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------+
+| Global Id | Track | Driver Type/Pin | Constraint | Clock Loads | Non-Clock Loads | FF   | Memory LUTs | RAMB | DSP | GT | MMCM | PLL | Hard IP | Net                         |
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------+
+| g0        | n/a   | BUFG/O          | None       |        2416 |               0 | 2393 |           0 |    4 |  16 |  0 |    0 |   0 |       0 | harnessSysPLL/inst/clk_out1 |
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------+
+* Clock Loads column represents cell count of net connects that connect to a clock pin. Internal cell leaf pins are not considered
+** Non-Clock Loads column represents cell count of non-clock pin loads
+*** Columns FF, LUTRAM, RAMB through 'Hard IP' represents load cell counts
+
+
+12. Clock Region Cell Placement per Global Clock: Region X1Y1
+-------------------------------------------------------------
+
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------+
+| Global Id | Track | Driver Type/Pin | Constraint | Clock Loads | Non-Clock Loads | FF   | Memory LUTs | RAMB | DSP | GT | MMCM | PLL | Hard IP | Net                         |
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------+
+| g0        | n/a   | BUFG/O          | None       |        1097 |               0 | 1058 |           0 |    0 |  39 |  0 |    0 |   0 |       0 | harnessSysPLL/inst/clk_out1 |
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------+
+* Clock Loads column represents cell count of net connects that connect to a clock pin. Internal cell leaf pins are not considered
+** Non-Clock Loads column represents cell count of non-clock pin loads
+*** Columns FF, LUTRAM, RAMB through 'Hard IP' represents load cell counts
+
+
+13. Clock Region Cell Placement per Global Clock: Region X0Y2
+-------------------------------------------------------------
+
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------+
+| Global Id | Track | Driver Type/Pin | Constraint | Clock Loads | Non-Clock Loads | FF   | Memory LUTs | RAMB | DSP | GT | MMCM | PLL | Hard IP | Net                         |
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------+
+| g0        | n/a   | BUFG/O          | None       |        3428 |               0 | 3401 |           2 |    2 |  19 |  0 |    0 |   0 |       0 | harnessSysPLL/inst/clk_out1 |
+| g1        | n/a   | BUFG/O          | None       |         291 |               0 |  291 |           0 |    0 |   0 |  0 |    0 |   0 |       0 | jtag_jtag_TCK_IBUF_BUFG     |
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------+
+* Clock Loads column represents cell count of net connects that connect to a clock pin. Internal cell leaf pins are not considered
+** Non-Clock Loads column represents cell count of non-clock pin loads
+*** Columns FF, LUTRAM, RAMB through 'Hard IP' represents load cell counts
+
+
+14. Clock Region Cell Placement per Global Clock: Region X1Y2
+-------------------------------------------------------------
+
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------------------------+
+| Global Id | Track | Driver Type/Pin | Constraint | Clock Loads | Non-Clock Loads | FF   | Memory LUTs | RAMB | DSP | GT | MMCM | PLL | Hard IP | Net                                           |
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------------------------+
+| g0        | n/a   | BUFG/O          | None       |        2037 |               0 | 1990 |          11 |    0 |  36 |  0 |    0 |   0 |       0 | harnessSysPLL/inst/clk_out1                   |
+| g2        | n/a   | BUFG/O          | None       |           1 |               0 |    0 |           0 |    0 |   0 |  0 |    1 |   0 |       0 | harnessSysPLL/inst/clkfbout_buf_harnessSysPLL |
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------------------------+
+* Clock Loads column represents cell count of net connects that connect to a clock pin. Internal cell leaf pins are not considered
+** Non-Clock Loads column represents cell count of non-clock pin loads
+*** Columns FF, LUTRAM, RAMB through 'Hard IP' represents load cell counts
+
+
+15. Clock Region Cell Placement per Global Clock: Region X0Y3
+-------------------------------------------------------------
+
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------+
+| Global Id | Track | Driver Type/Pin | Constraint | Clock Loads | Non-Clock Loads | FF   | Memory LUTs | RAMB | DSP | GT | MMCM | PLL | Hard IP | Net                         |
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------+
+| g0        | n/a   | BUFG/O          | None       |        4281 |               0 | 4185 |          69 |    6 |  19 |  0 |    0 |   0 |       0 | harnessSysPLL/inst/clk_out1 |
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------+
+* Clock Loads column represents cell count of net connects that connect to a clock pin. Internal cell leaf pins are not considered
+** Non-Clock Loads column represents cell count of non-clock pin loads
+*** Columns FF, LUTRAM, RAMB through 'Hard IP' represents load cell counts
+
+
+16. Clock Region Cell Placement per Global Clock: Region X1Y3
+-------------------------------------------------------------
+
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------+
+| Global Id | Track | Driver Type/Pin | Constraint | Clock Loads | Non-Clock Loads | FF   | Memory LUTs | RAMB | DSP | GT | MMCM | PLL | Hard IP | Net                         |
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------+
+| g0        | n/a   | BUFG/O          | None       |        1227 |               0 | 1129 |          63 |    0 |  35 |  0 |    0 |   0 |       0 | harnessSysPLL/inst/clk_out1 |
++-----------+-------+-----------------+------------+-------------+-----------------+------+-------------+------+-----+----+------+-----+---------+-----------------------------+
+* Clock Loads column represents cell count of net connects that connect to a clock pin. Internal cell leaf pins are not considered
+** Non-Clock Loads column represents cell count of non-clock pin loads
+*** Columns FF, LUTRAM, RAMB through 'Hard IP' represents load cell counts
+
+
+
+# Location of BUFG Primitives 
+set_property LOC BUFGCTRL_X0Y17 [get_cells jtag_jtag_TCK_IBUF_BUFG_inst]
+set_property LOC BUFGCTRL_X0Y18 [get_cells harnessSysPLL/inst/clkf_buf]
+set_property LOC BUFGCTRL_X0Y16 [get_cells harnessSysPLL/inst/clkout1_buf]
+
+# Location of IO Primitives which is load of clock spine
+
+# Location of clock ports
+set_property LOC IOB_X1Y126 [get_ports sys_clock]
+
+# Clock net "jtag_jtag_TCK_IBUF_BUFG" driven by instance "jtag_jtag_TCK_IBUF_BUFG_inst" located at site "BUFGCTRL_X0Y17"
+#startgroup
+create_pblock {CLKAG_jtag_jtag_TCK_IBUF_BUFG}
+add_cells_to_pblock [get_pblocks  {CLKAG_jtag_jtag_TCK_IBUF_BUFG}] [get_cells -filter { PRIMITIVE_GROUP != I/O && IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL } -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="jtag_jtag_TCK_IBUF_BUFG"}]]]
+resize_pblock [get_pblocks {CLKAG_jtag_jtag_TCK_IBUF_BUFG}] -add {CLOCKREGION_X0Y2:CLOCKREGION_X0Y2}
+#endgroup
+
+# Clock net "harnessSysPLL/inst/clk_out1" driven by instance "harnessSysPLL/inst/clkout1_buf" located at site "BUFGCTRL_X0Y16"
+#startgroup
+create_pblock {CLKAG_harnessSysPLL/inst/clk_out1}
+add_cells_to_pblock [get_pblocks  {CLKAG_harnessSysPLL/inst/clk_out1}] [get_cells -filter { PRIMITIVE_GROUP != I/O && IS_PRIMITIVE==1 && PRIMITIVE_LEVEL !=INTERNAL } -of_object [get_pins -filter {DIRECTION==IN} -of_objects [get_nets -hierarchical -filter {PARENT=="harnessSysPLL/inst/clk_out1"}]]]
+resize_pblock [get_pblocks {CLKAG_harnessSysPLL/inst/clk_out1}] -add {CLOCKREGION_X0Y0:CLOCKREGION_X0Y0 CLOCKREGION_X0Y1:CLOCKREGION_X0Y1 CLOCKREGION_X0Y2:CLOCKREGION_X0Y2 CLOCKREGION_X0Y3:CLOCKREGION_X0Y3 CLOCKREGION_X1Y0:CLOCKREGION_X1Y0 CLOCKREGION_X1Y1:CLOCKREGION_X1Y1 CLOCKREGION_X1Y2:CLOCKREGION_X1Y2 CLOCKREGION_X1Y3:CLOCKREGION_X1Y3}
+#endgroup
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date         : Mon Aug  3 23:13:50 2026
+| Host         : trungp1412 running 64-bit Red Hat Enterprise Linux 10.2 (Coughlan)"
+RELEASE_TYPE=stable
+| Command      : report_ram_utilization -file /home/trungpham/PROJECT/US/chipyard/RISC-V-Demo/fpga/generated-src/chipyard.fpga.arty100t.Arty100TwoDDRHarness.MyRocketArty32TConfig/obj/report/utilization.txt -append -detail
+| Design       : Arty100TwoDDRHarness
+| Device       : xc7a100tcsg324-1
+| Speed File   : -1
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+RAM Usage Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Memory Description
+3. Memory Utilization - Inferred
+4. Memory Performance - Inferred
+5. Block Ram / URAM Memory Power - Inferred
+
+1. Summary
+----------
+
++--------------------------+------------+-----------+-------+-----------+
+| Memory Type              | Total Used | Available | Util% | Inferred% |
++--------------------------+------------+-----------+-------+-----------+
+| BlockRAM                 |         13 |       135 |  9.63 |    100.00 |
+|  RAMB36E1                |          5 |           |       |    100.00 |
+|  RAMB18E1                |         16 |           |       |    100.00 |
+| LUTMs as Distributed RAM |        554 |     19000 |  2.92 |    100.00 |
+|  LUTMs as RAM64M         |         48 |           |       |    100.00 |
+|  LUTMs as RAM32X1D       |         18 |           |       |    100.00 |
+|  LUTMs as RAM32M         |        488 |           |       |    100.00 |
++--------------------------+------------+-----------+-------+-----------+
+*  Each RAMB18 is calculated as 0.5 BlockRAM
+**  Tables 2, 3, 4 and 5 cover RAMs inferred by Vivado Synthesis using XPMs or RTL inference
+***  XRAMs are not reported for detailed tables
+
+
+2. Memory Description
+---------------------
+
++------------------------------------------------------------------------------------------------------------------------------+------------+-----------+-------------+------------------------+------------------------+
+| Memory Name                                                                                                                  | Array Size | RAM_STYLE | Memory Type | Port 1 Dimension / Map | Port 2 Dimension / Map |
++------------------------------------------------------------------------------------------------------------------------------+------------+-----------+-------------+------------------------+------------------------+
+| chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_0/ram              |      32768 |           | RAM_SDP     | 4096x8                 | 4096x8                 |
+|  chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_0/ram_reg         |      32768 |      AUTO |             |  A:A:4096x8            |  B:B:4096x8            |
+| chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_1/ram              |      32768 |           | RAM_SDP     | 4096x8                 | 4096x8                 |
+|  chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_1/ram_reg         |      32768 |      AUTO |             |  A:A:4096x8            |  B:B:4096x8            |
+| chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_2/ram              |      32768 |           | RAM_SDP     | 4096x8                 | 4096x8                 |
+|  chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_2/ram_reg         |      32768 |      AUTO |             |  A:A:4096x8            |  B:B:4096x8            |
+| chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_3/ram              |      32768 |           | RAM_SDP     | 4096x8                 | 4096x8                 |
+|  chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_3/ram_reg         |      32768 |      AUTO |             |  A:A:4096x8            |  B:B:4096x8            |
+| chiptop0/system/tile_prci_domain/tile_reset_domain_tile/frontend/icache/data_arrays_0_0/data_arrays_0_0_ext/mem_0_0/ram      |      32768 |           | RAM_SDP     | 1024x32                | 1024x32                |
+|  chiptop0/system/tile_prci_domain/tile_reset_domain_tile/frontend/icache/data_arrays_0_0/data_arrays_0_0_ext/mem_0_0/ram_reg |      32768 |      AUTO |             |  A:A:1024x32           |  B:B:1024x32           |
+| chiptop0/system/cnn/impl/cnn/u_weight_manager/u_weight_sram/gen_bram[0].bram_inst/mem                                        |       4096 |           | RAM_SP      | 1024x8                 |                        |
+|  chiptop0/system/cnn/impl/cnn/u_weight_manager/u_weight_sram/gen_bram[0].bram_inst/mem_reg                                   |       8192 |      AUTO |             |  A:A:512x8             |                        |
+| chiptop0/system/cnn/impl/cnn/u_weight_manager/u_weight_sram/gen_bram[1].bram_inst/mem                                        |       4096 |           | RAM_SP      | 1024x8                 |                        |
+|  chiptop0/system/cnn/impl/cnn/u_weight_manager/u_weight_sram/gen_bram[1].bram_inst/mem_reg                                   |       8192 |      AUTO |             |  A:A:512x8             |                        |
+| chiptop0/system/cnn/impl/cnn/u_weight_manager/u_weight_sram/gen_bram[2].bram_inst/mem                                        |       2048 |           | RAM_SP      | 1024x4                 |                        |
+|  chiptop0/system/cnn/impl/cnn/u_weight_manager/u_weight_sram/gen_bram[2].bram_inst/mem_reg                                   |       4096 |      AUTO |             |  A:A:512x4             |                        |
+| chiptop0/system/tile_prci_domain/tile_reset_domain_tile/frontend/icache/tag_array_0/tag_array_0_ext/mem_0_0/ram              |       1344 |           | RAM_SDP     | 512x21                 | 512x21                 |
+|  chiptop0/system/tile_prci_domain/tile_reset_domain_tile/frontend/icache/tag_array_0/tag_array_0_ext/mem_0_0/ram_reg         |      10752 |      AUTO |             |  B:B:64x21             |  A:A:64x21             |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem                                          |       1024 |           | RAM_SP      | 1024x8                 |                        |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg                                     |       8192 |      AUTO |             |  A:A:128x8             |                        |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem                                          |       1024 |           | RAM_SP      | 1024x8                 |                        |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem_reg                                     |       8192 |      AUTO |             |  A:A:128x8             |                        |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_1/gen_bram[0].bram_inst/mem                                          |       1024 |           | RAM_SP      | 1024x8                 |                        |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_1/gen_bram[0].bram_inst/mem_reg                                     |       8192 |      AUTO |             |  A:A:128x8             |                        |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_1/gen_bram[1].bram_inst/mem                                          |       1024 |           | RAM_SP      | 1024x8                 |                        |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_1/gen_bram[1].bram_inst/mem_reg                                     |       8192 |      AUTO |             |  A:A:128x8             |                        |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_2/gen_bram[0].bram_inst/mem                                          |       1024 |           | RAM_SP      | 1024x8                 |                        |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_2/gen_bram[0].bram_inst/mem_reg                                     |       8192 |      AUTO |             |  A:A:128x8             |                        |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_2/gen_bram[1].bram_inst/mem                                          |       1024 |           | RAM_SP      | 1024x8                 |                        |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_2/gen_bram[1].bram_inst/mem_reg                                     |       8192 |      AUTO |             |  A:A:128x8             |                        |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_0/gen_bram[0].bram_inst/mem                                          |       1024 |           | RAM_SP      | 1024x8                 |                        |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_0/gen_bram[0].bram_inst/mem_reg                                     |       8192 |      AUTO |             |  A:A:128x8             |                        |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_0/gen_bram[1].bram_inst/mem                                          |       1024 |           | RAM_SP      | 1024x8                 |                        |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_0/gen_bram[1].bram_inst/mem_reg                                     |       8192 |      AUTO |             |  A:A:128x8             |                        |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_1/gen_bram[0].bram_inst/mem                                          |       1024 |           | RAM_SP      | 1024x8                 |                        |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_1/gen_bram[0].bram_inst/mem_reg                                     |       8192 |      AUTO |             |  A:A:128x8             |                        |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_1/gen_bram[1].bram_inst/mem                                          |       1024 |           | RAM_SP      | 1024x8                 |                        |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_1/gen_bram[1].bram_inst/mem_reg                                     |       8192 |      AUTO |             |  A:A:128x8             |                        |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_2/gen_bram[0].bram_inst/mem                                          |       1024 |           | RAM_SP      | 1024x8                 |                        |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_2/gen_bram[0].bram_inst/mem_reg                                     |       8192 |      AUTO |             |  A:A:128x8             |                        |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_2/gen_bram[1].bram_inst/mem                                          |       1024 |           | RAM_SP      | 1024x8                 |                        |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_2/gen_bram[1].bram_inst/mem_reg                                     |       8192 |      AUTO |             |  A:A:128x8             |                        |
++------------------------------------------------------------------------------------------------------------------------------+------------+-----------+-------------+------------------------+------------------------+
+
+
+3. Memory Utilization - Inferred
+--------------------------------
+
++------------------------------------------------------------------------------------------------------------------------------+-----------+-----------+----------------+-----------+-----------+---------+---------------+---------------+---------+---------------+---------------+---------+---------------+---------------+---------+---------------+---------------+
+| Memory Name                                                                                                                  | Primitive | RAM STYLE | Available Bits | Used Bits | Bit Util% | A Depth | A Depth Avail | A Depth Util% | A Width | A Width Avail | A Width Util% | B Depth | B Depth Avail | B Depth Util% | B Width | B Width Avail | B Width Util% |
++------------------------------------------------------------------------------------------------------------------------------+-----------+-----------+----------------+-----------+-----------+---------+---------------+---------------+---------+---------------+---------------+---------+---------------+---------------+---------+---------------+---------------+
+| chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_0/ram              |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_0/ram_reg         | RAMB36E1  |      AUTO |          36864 |     32768 |     88.89 |    4096 |          4096 |        100.00 |       8 |             9 |         88.89 |    4096 |          4096 |        100.00 |       8 |             9 |         88.89 |
+| chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_1/ram              |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_1/ram_reg         | RAMB36E1  |      AUTO |          36864 |     32768 |     88.89 |    4096 |          4096 |        100.00 |       8 |             9 |         88.89 |    4096 |          4096 |        100.00 |       8 |             9 |         88.89 |
+| chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_2/ram              |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_2/ram_reg         | RAMB36E1  |      AUTO |          36864 |     32768 |     88.89 |    4096 |          4096 |        100.00 |       8 |             9 |         88.89 |    4096 |          4096 |        100.00 |       8 |             9 |         88.89 |
+| chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_3/ram              |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_3/ram_reg         | RAMB36E1  |      AUTO |          36864 |     32768 |     88.89 |    4096 |          4096 |        100.00 |       8 |             9 |         88.89 |    4096 |          4096 |        100.00 |       8 |             9 |         88.89 |
+| chiptop0/system/tile_prci_domain/tile_reset_domain_tile/frontend/icache/data_arrays_0_0/data_arrays_0_0_ext/mem_0_0/ram      |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  chiptop0/system/tile_prci_domain/tile_reset_domain_tile/frontend/icache/data_arrays_0_0/data_arrays_0_0_ext/mem_0_0/ram_reg | RAMB36E1  |      AUTO |          36864 |     32768 |     88.89 |    1024 |          1024 |        100.00 |      32 |            36 |         88.89 |    1024 |          1024 |        100.00 |      32 |            36 |         88.89 |
+| chiptop0/system/cnn/impl/cnn/u_weight_manager/u_weight_sram/gen_bram[0].bram_inst/mem                                        |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  chiptop0/system/cnn/impl/cnn/u_weight_manager/u_weight_sram/gen_bram[0].bram_inst/mem_reg                                   | RAMB18E1  |      AUTO |          18432 |      4096 |     22.22 |     512 |          1024 |         50.00 |       8 |            18 |         44.44 |         |               |               |         |               |               |
+| chiptop0/system/cnn/impl/cnn/u_weight_manager/u_weight_sram/gen_bram[1].bram_inst/mem                                        |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  chiptop0/system/cnn/impl/cnn/u_weight_manager/u_weight_sram/gen_bram[1].bram_inst/mem_reg                                   | RAMB18E1  |      AUTO |          18432 |      4096 |     22.22 |     512 |          1024 |         50.00 |       8 |            18 |         44.44 |         |               |               |         |               |               |
+| chiptop0/system/cnn/impl/cnn/u_weight_manager/u_weight_sram/gen_bram[2].bram_inst/mem                                        |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  chiptop0/system/cnn/impl/cnn/u_weight_manager/u_weight_sram/gen_bram[2].bram_inst/mem_reg                                   | RAMB18E1  |      AUTO |          18432 |      2048 |     11.11 |     512 |          1024 |         50.00 |       4 |            18 |         22.22 |         |               |               |         |               |               |
+| chiptop0/system/tile_prci_domain/tile_reset_domain_tile/frontend/icache/tag_array_0/tag_array_0_ext/mem_0_0/ram              |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  chiptop0/system/tile_prci_domain/tile_reset_domain_tile/frontend/icache/tag_array_0/tag_array_0_ext/mem_0_0/ram_reg         | RAMB18E1  |      AUTO |          18432 |      1344 |      7.29 |      64 |           512 |         12.50 |      21 |            36 |         58.33 |      64 |           512 |         12.50 |      21 |            36 |         58.33 |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem                                          |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg                                     | RAMB18E1  |      AUTO |          18432 |      1024 |      5.56 |     128 |          1024 |         12.50 |       8 |            18 |         44.44 |         |               |               |         |               |               |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem                                          |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem_reg                                     | RAMB18E1  |      AUTO |          18432 |      1024 |      5.56 |     128 |          1024 |         12.50 |       8 |            18 |         44.44 |         |               |               |         |               |               |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_1/gen_bram[0].bram_inst/mem                                          |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_1/gen_bram[0].bram_inst/mem_reg                                     | RAMB18E1  |      AUTO |          18432 |      1024 |      5.56 |     128 |          1024 |         12.50 |       8 |            18 |         44.44 |         |               |               |         |               |               |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_1/gen_bram[1].bram_inst/mem                                          |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_1/gen_bram[1].bram_inst/mem_reg                                     | RAMB18E1  |      AUTO |          18432 |      1024 |      5.56 |     128 |          1024 |         12.50 |       8 |            18 |         44.44 |         |               |               |         |               |               |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_2/gen_bram[0].bram_inst/mem                                          |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_2/gen_bram[0].bram_inst/mem_reg                                     | RAMB18E1  |      AUTO |          18432 |      1024 |      5.56 |     128 |          1024 |         12.50 |       8 |            18 |         44.44 |         |               |               |         |               |               |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_2/gen_bram[1].bram_inst/mem                                          |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_2/gen_bram[1].bram_inst/mem_reg                                     | RAMB18E1  |      AUTO |          18432 |      1024 |      5.56 |     128 |          1024 |         12.50 |       8 |            18 |         44.44 |         |               |               |         |               |               |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_0/gen_bram[0].bram_inst/mem                                          |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_0/gen_bram[0].bram_inst/mem_reg                                     | RAMB18E1  |      AUTO |          18432 |      1024 |      5.56 |     128 |          1024 |         12.50 |       8 |            18 |         44.44 |         |               |               |         |               |               |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_0/gen_bram[1].bram_inst/mem                                          |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_0/gen_bram[1].bram_inst/mem_reg                                     | RAMB18E1  |      AUTO |          18432 |      1024 |      5.56 |     128 |          1024 |         12.50 |       8 |            18 |         44.44 |         |               |               |         |               |               |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_1/gen_bram[0].bram_inst/mem                                          |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_1/gen_bram[0].bram_inst/mem_reg                                     | RAMB18E1  |      AUTO |          18432 |      1024 |      5.56 |     128 |          1024 |         12.50 |       8 |            18 |         44.44 |         |               |               |         |               |               |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_1/gen_bram[1].bram_inst/mem                                          |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_1/gen_bram[1].bram_inst/mem_reg                                     | RAMB18E1  |      AUTO |          18432 |      1024 |      5.56 |     128 |          1024 |         12.50 |       8 |            18 |         44.44 |         |               |               |         |               |               |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_2/gen_bram[0].bram_inst/mem                                          |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_2/gen_bram[0].bram_inst/mem_reg                                     | RAMB18E1  |      AUTO |          18432 |      1024 |      5.56 |     128 |          1024 |         12.50 |       8 |            18 |         44.44 |         |               |               |         |               |               |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_2/gen_bram[1].bram_inst/mem                                          |           |           |                |           |           |         |               |               |         |               |               |         |               |               |         |               |               |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_2/gen_bram[1].bram_inst/mem_reg                                     | RAMB18E1  |      AUTO |          18432 |      1024 |      5.56 |     128 |          1024 |         12.50 |       8 |            18 |         44.44 |         |               |               |         |               |               |
++------------------------------------------------------------------------------------------------------------------------------+-----------+-----------+----------------+-----------+-----------+---------+---------------+---------------+---------+---------------+---------------+---------+---------------+---------------+---------+---------------+---------------+
+
+
+4. Memory Performance - Inferred
+--------------------------------
+
++------------------------------------------------------------------------------------------------------------------------------+-----------+------------------------+------------------------+--------------+-------------------------+-------------+-------------------------+-----------+--------+--------+---------+-----------+--------+--------+---------+
+| Memory Name                                                                                                                  | Primitive | Port 1 Dimension / Map | Port 2 Dimension / Map | Port A Type  | Port A Requirement (ns) | Port B Type | Port B Requirement (ns) | A Cascade | IREG_A | OREG_A | DOA_REG | B Cascade | IREG_B | OREG_B | DOB_REG |
++------------------------------------------------------------------------------------------------------------------------------+-----------+------------------------+------------------------+--------------+-------------------------+-------------+-------------------------+-----------+--------+--------+---------+-----------+--------+--------+---------+
+| chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_0/ram              |           | 4096x8                 | 4096x8                 |              |                         |             |                         |           |        |        |         |           |        |        |         |
+|  chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_0/ram_reg         | RAMB36E1  |  A:A:4096x8            |  B:B:4096x8            |        Write |                    20.0 |        Read |                    20.0 |           |        |        |       0 |           |        |        |       0 |
+| chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_1/ram              |           | 4096x8                 | 4096x8                 |              |                         |             |                         |           |        |        |         |           |        |        |         |
+|  chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_1/ram_reg         | RAMB36E1  |  A:A:4096x8            |  B:B:4096x8            |        Write |                    20.0 |        Read |                    20.0 |           |        |        |       0 |           |        |        |       0 |
+| chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_2/ram              |           | 4096x8                 | 4096x8                 |              |                         |             |                         |           |        |        |         |           |        |        |         |
+|  chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_2/ram_reg         | RAMB36E1  |  A:A:4096x8            |  B:B:4096x8            |        Write |                    20.0 |        Read |                    20.0 |           |        |        |       0 |           |        |        |       0 |
+| chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_3/ram              |           | 4096x8                 | 4096x8                 |              |                         |             |                         |           |        |        |         |           |        |        |         |
+|  chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_3/ram_reg         | RAMB36E1  |  A:A:4096x8            |  B:B:4096x8            |        Write |                    20.0 |        Read |                    20.0 |           |        |        |       0 |           |        |        |       0 |
+| chiptop0/system/tile_prci_domain/tile_reset_domain_tile/frontend/icache/data_arrays_0_0/data_arrays_0_0_ext/mem_0_0/ram      |           | 1024x32                | 1024x32                |              |                         |             |                         |           |        |        |         |           |        |        |         |
+|  chiptop0/system/tile_prci_domain/tile_reset_domain_tile/frontend/icache/data_arrays_0_0/data_arrays_0_0_ext/mem_0_0/ram_reg | RAMB36E1  |  A:A:1024x32           |  B:B:1024x32           |        Write |                    20.0 |        Read |                    20.0 |           |        |        |       0 |           |        |        |       1 |
+| chiptop0/system/cnn/impl/cnn/u_weight_manager/u_weight_sram/gen_bram[0].bram_inst/mem                                        |           | 1024x8                 |                        |              |                         |             |                         |           |        |        |         |           |        |        |         |
+|  chiptop0/system/cnn/impl/cnn/u_weight_manager/u_weight_sram/gen_bram[0].bram_inst/mem_reg                                   | RAMB18E1  |  A:A:512x8             |                        | Read / Write |                    20.0 |             |                         |           |        |        |       0 |           |        |        |         |
+| chiptop0/system/cnn/impl/cnn/u_weight_manager/u_weight_sram/gen_bram[1].bram_inst/mem                                        |           | 1024x8                 |                        |              |                         |             |                         |           |        |        |         |           |        |        |         |
+|  chiptop0/system/cnn/impl/cnn/u_weight_manager/u_weight_sram/gen_bram[1].bram_inst/mem_reg                                   | RAMB18E1  |  A:A:512x8             |                        | Read / Write |                    20.0 |             |                         |           |        |        |       0 |           |        |        |         |
+| chiptop0/system/cnn/impl/cnn/u_weight_manager/u_weight_sram/gen_bram[2].bram_inst/mem                                        |           | 1024x4                 |                        |              |                         |             |                         |           |        |        |         |           |        |        |         |
+|  chiptop0/system/cnn/impl/cnn/u_weight_manager/u_weight_sram/gen_bram[2].bram_inst/mem_reg                                   | RAMB18E1  |  A:A:512x4             |                        | Read / Write |                    20.0 |             |                         |           |        |        |       0 |           |        |        |         |
+| chiptop0/system/tile_prci_domain/tile_reset_domain_tile/frontend/icache/tag_array_0/tag_array_0_ext/mem_0_0/ram              |           | 512x21                 | 512x21                 |              |                         |             |                         |           |        |        |         |           |        |        |         |
+|  chiptop0/system/tile_prci_domain/tile_reset_domain_tile/frontend/icache/tag_array_0/tag_array_0_ext/mem_0_0/ram_reg         | RAMB18E1  |  B:B:64x21             |  A:A:64x21             |         Read |                    20.0 |       Write |                    20.0 |           |        |        |       0 |           |        |        |       0 |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem                                          |           | 1024x8                 |                        |              |                         |             |                         |           |        |        |         |           |        |        |         |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg                                     | RAMB18E1  |  A:A:128x8             |                        | Read / Write |                    20.0 |             |                         |           |        |        |       0 |           |        |        |         |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem                                          |           | 1024x8                 |                        |              |                         |             |                         |           |        |        |         |           |        |        |         |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem_reg                                     | RAMB18E1  |  A:A:128x8             |                        | Read / Write |                    20.0 |             |                         |           |        |        |       0 |           |        |        |         |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_1/gen_bram[0].bram_inst/mem                                          |           | 1024x8                 |                        |              |                         |             |                         |           |        |        |         |           |        |        |         |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_1/gen_bram[0].bram_inst/mem_reg                                     | RAMB18E1  |  A:A:128x8             |                        | Read / Write |                    20.0 |             |                         |           |        |        |       0 |           |        |        |         |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_1/gen_bram[1].bram_inst/mem                                          |           | 1024x8                 |                        |              |                         |             |                         |           |        |        |         |           |        |        |         |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_1/gen_bram[1].bram_inst/mem_reg                                     | RAMB18E1  |  A:A:128x8             |                        | Read / Write |                    20.0 |             |                         |           |        |        |       0 |           |        |        |         |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_2/gen_bram[0].bram_inst/mem                                          |           | 1024x8                 |                        |              |                         |             |                         |           |        |        |         |           |        |        |         |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_2/gen_bram[0].bram_inst/mem_reg                                     | RAMB18E1  |  A:A:128x8             |                        | Read / Write |                    20.0 |             |                         |           |        |        |       0 |           |        |        |         |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_2/gen_bram[1].bram_inst/mem                                          |           | 1024x8                 |                        |              |                         |             |                         |           |        |        |         |           |        |        |         |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_2/gen_bram[1].bram_inst/mem_reg                                     | RAMB18E1  |  A:A:128x8             |                        | Read / Write |                    20.0 |             |                         |           |        |        |       0 |           |        |        |         |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_0/gen_bram[0].bram_inst/mem                                          |           | 1024x8                 |                        |              |                         |             |                         |           |        |        |         |           |        |        |         |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_0/gen_bram[0].bram_inst/mem_reg                                     | RAMB18E1  |  A:A:128x8             |                        | Read / Write |                    20.0 |             |                         |           |        |        |       0 |           |        |        |         |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_0/gen_bram[1].bram_inst/mem                                          |           | 1024x8                 |                        |              |                         |             |                         |           |        |        |         |           |        |        |         |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_0/gen_bram[1].bram_inst/mem_reg                                     | RAMB18E1  |  A:A:128x8             |                        | Read / Write |                    20.0 |             |                         |           |        |        |       0 |           |        |        |         |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_1/gen_bram[0].bram_inst/mem                                          |           | 1024x8                 |                        |              |                         |             |                         |           |        |        |         |           |        |        |         |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_1/gen_bram[0].bram_inst/mem_reg                                     | RAMB18E1  |  A:A:128x8             |                        | Read / Write |                    20.0 |             |                         |           |        |        |       0 |           |        |        |         |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_1/gen_bram[1].bram_inst/mem                                          |           | 1024x8                 |                        |              |                         |             |                         |           |        |        |         |           |        |        |         |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_1/gen_bram[1].bram_inst/mem_reg                                     | RAMB18E1  |  A:A:128x8             |                        | Read / Write |                    20.0 |             |                         |           |        |        |       0 |           |        |        |         |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_2/gen_bram[0].bram_inst/mem                                          |           | 1024x8                 |                        |              |                         |             |                         |           |        |        |         |           |        |        |         |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_2/gen_bram[0].bram_inst/mem_reg                                     | RAMB18E1  |  A:A:128x8             |                        | Read / Write |                    20.0 |             |                         |           |        |        |       0 |           |        |        |         |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_2/gen_bram[1].bram_inst/mem                                          |           | 1024x8                 |                        |              |                         |             |                         |           |        |        |         |           |        |        |         |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_2/gen_bram[1].bram_inst/mem_reg                                     | RAMB18E1  |  A:A:128x8             |                        | Read / Write |                    20.0 |             |                         |           |        |        |       0 |           |        |        |         |
++------------------------------------------------------------------------------------------------------------------------------+-----------+------------------------+------------------------+--------------+-------------------------+-------------+-------------------------+-----------+--------+--------+---------+-----------+--------+--------+---------+
+
+
+5. Block Ram / URAM Memory Power - Inferred
+-------------------------------------------
+
++------------------------------------------------------------------------------------------------------------------------------+-----------+------------------------+------------------------+--------------------+---------------+-------------------+-----------+--------------------+---------------+-------------------+-----------+
+| Memory Name                                                                                                                  | Primitive | Port 1 Dimension / Map | Port 2 Dimension / Map | Port A Power Gated | Port A Enable | Port A WRITE_MODE | A Cascade | Port B Power Gated | Port B Enable | Port B WRITE_MODE | B Cascade |
++------------------------------------------------------------------------------------------------------------------------------+-----------+------------------------+------------------------+--------------------+---------------+-------------------+-----------+--------------------+---------------+-------------------+-----------+
+| chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_0/ram              |           | 4096x8                 | 4096x8                 |                    |               |                   |           |                    |               |                   |           |
+|  chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_0/ram_reg         | RAMB36E1  |  A:A:4096x8            |  B:B:4096x8            |        ENARDEN=AUG |        SIGNAL |        READ_FIRST |           |        ENARDEN=AUG |         POWER |       WRITE_FIRST |           |
+| chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_1/ram              |           | 4096x8                 | 4096x8                 |                    |               |                   |           |                    |               |                   |           |
+|  chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_1/ram_reg         | RAMB36E1  |  A:A:4096x8            |  B:B:4096x8            |        ENARDEN=AUG |        SIGNAL |        READ_FIRST |           |        ENARDEN=AUG |         POWER |       WRITE_FIRST |           |
+| chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_2/ram              |           | 4096x8                 | 4096x8                 |                    |               |                   |           |                    |               |                   |           |
+|  chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_2/ram_reg         | RAMB36E1  |  A:A:4096x8            |  B:B:4096x8            |        ENARDEN=AUG |        SIGNAL |        READ_FIRST |           |        ENARDEN=AUG |         POWER |       WRITE_FIRST |           |
+| chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_3/ram              |           | 4096x8                 | 4096x8                 |                    |               |                   |           |                    |               |                   |           |
+|  chiptop0/system/tile_prci_domain/tile_reset_domain_tile/dcache/data/data_arrays_0/data_arrays_0_ext/mem_0_3/ram_reg         | RAMB36E1  |  A:A:4096x8            |  B:B:4096x8            |                    |        SIGNAL |        READ_FIRST |           |                    |         POWER |       WRITE_FIRST |           |
+| chiptop0/system/tile_prci_domain/tile_reset_domain_tile/frontend/icache/data_arrays_0_0/data_arrays_0_0_ext/mem_0_0/ram      |           | 1024x32                | 1024x32                |                    |               |                   |           |                    |               |                   |           |
+|  chiptop0/system/tile_prci_domain/tile_reset_domain_tile/frontend/icache/data_arrays_0_0/data_arrays_0_0_ext/mem_0_0/ram_reg | RAMB36E1  |  A:A:1024x32           |  B:B:1024x32           |        ENARDEN=NEW |        SIGNAL |        READ_FIRST |           |        ENARDEN=NEW |         POWER |       WRITE_FIRST |           |
+| chiptop0/system/cnn/impl/cnn/u_weight_manager/u_weight_sram/gen_bram[0].bram_inst/mem                                        |           | 1024x8                 |                        |                    |               |                   |           |                    |               |                   |           |
+|  chiptop0/system/cnn/impl/cnn/u_weight_manager/u_weight_sram/gen_bram[0].bram_inst/mem_reg                                   | RAMB18E1  |  A:A:512x8             |                        |                    |        SIGNAL |         NO_CHANGE |           |                    |               |                   |           |
+| chiptop0/system/cnn/impl/cnn/u_weight_manager/u_weight_sram/gen_bram[1].bram_inst/mem                                        |           | 1024x8                 |                        |                    |               |                   |           |                    |               |                   |           |
+|  chiptop0/system/cnn/impl/cnn/u_weight_manager/u_weight_sram/gen_bram[1].bram_inst/mem_reg                                   | RAMB18E1  |  A:A:512x8             |                        |                    |        SIGNAL |         NO_CHANGE |           |                    |               |                   |           |
+| chiptop0/system/cnn/impl/cnn/u_weight_manager/u_weight_sram/gen_bram[2].bram_inst/mem                                        |           | 1024x4                 |                        |                    |               |                   |           |                    |               |                   |           |
+|  chiptop0/system/cnn/impl/cnn/u_weight_manager/u_weight_sram/gen_bram[2].bram_inst/mem_reg                                   | RAMB18E1  |  A:A:512x4             |                        |                    |        SIGNAL |         NO_CHANGE |           |                    |               |                   |           |
+| chiptop0/system/tile_prci_domain/tile_reset_domain_tile/frontend/icache/tag_array_0/tag_array_0_ext/mem_0_0/ram              |           | 512x21                 | 512x21                 |                    |               |                   |           |                    |               |                   |           |
+|  chiptop0/system/tile_prci_domain/tile_reset_domain_tile/frontend/icache/tag_array_0/tag_array_0_ext/mem_0_0/ram_reg         | RAMB18E1  |  B:B:64x21             |  A:A:64x21             |        ENBWREN=AUG |         POWER |        READ_FIRST |           |        ENBWREN=AUG |        SIGNAL |        READ_FIRST |           |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem                                          |           | 1024x8                 |                        |                    |               |                   |           |                    |               |                   |           |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg                                     | RAMB18E1  |  A:A:128x8             |                        |                    |         POWER |         NO_CHANGE |           |                    |               |                   |           |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem                                          |           | 1024x8                 |                        |                    |               |                   |           |                    |               |                   |           |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem_reg                                     | RAMB18E1  |  A:A:128x8             |                        |                    |         POWER |         NO_CHANGE |           |                    |               |                   |           |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_1/gen_bram[0].bram_inst/mem                                          |           | 1024x8                 |                        |                    |               |                   |           |                    |               |                   |           |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_1/gen_bram[0].bram_inst/mem_reg                                     | RAMB18E1  |  A:A:128x8             |                        |                    |         POWER |         NO_CHANGE |           |                    |               |                   |           |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_1/gen_bram[1].bram_inst/mem                                          |           | 1024x8                 |                        |                    |               |                   |           |                    |               |                   |           |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_1/gen_bram[1].bram_inst/mem_reg                                     | RAMB18E1  |  A:A:128x8             |                        |                    |         POWER |         NO_CHANGE |           |                    |               |                   |           |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_2/gen_bram[0].bram_inst/mem                                          |           | 1024x8                 |                        |                    |               |                   |           |                    |               |                   |           |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_2/gen_bram[0].bram_inst/mem_reg                                     | RAMB18E1  |  A:A:128x8             |                        |                    |         POWER |         NO_CHANGE |           |                    |               |                   |           |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_2/gen_bram[1].bram_inst/mem                                          |           | 1024x8                 |                        |                    |               |                   |           |                    |               |                   |           |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_2/gen_bram[1].bram_inst/mem_reg                                     | RAMB18E1  |  A:A:128x8             |                        |                    |         POWER |         NO_CHANGE |           |                    |               |                   |           |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_0/gen_bram[0].bram_inst/mem                                          |           | 1024x8                 |                        |                    |               |                   |           |                    |               |                   |           |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_0/gen_bram[0].bram_inst/mem_reg                                     | RAMB18E1  |  A:A:128x8             |                        |                    |         POWER |         NO_CHANGE |           |                    |               |                   |           |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_0/gen_bram[1].bram_inst/mem                                          |           | 1024x8                 |                        |                    |               |                   |           |                    |               |                   |           |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_0/gen_bram[1].bram_inst/mem_reg                                     | RAMB18E1  |  A:A:128x8             |                        |                    |         POWER |         NO_CHANGE |           |                    |               |                   |           |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_1/gen_bram[0].bram_inst/mem                                          |           | 1024x8                 |                        |                    |               |                   |           |                    |               |                   |           |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_1/gen_bram[0].bram_inst/mem_reg                                     | RAMB18E1  |  A:A:128x8             |                        |                    |         POWER |         NO_CHANGE |           |                    |               |                   |           |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_1/gen_bram[1].bram_inst/mem                                          |           | 1024x8                 |                        |                    |               |                   |           |                    |               |                   |           |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_1/gen_bram[1].bram_inst/mem_reg                                     | RAMB18E1  |  A:A:128x8             |                        |                    |         POWER |         NO_CHANGE |           |                    |               |                   |           |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_2/gen_bram[0].bram_inst/mem                                          |           | 1024x8                 |                        |                    |               |                   |           |                    |               |                   |           |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_2/gen_bram[0].bram_inst/mem_reg                                     | RAMB18E1  |  A:A:128x8             |                        |                    |         POWER |         NO_CHANGE |           |                    |               |                   |           |
+| chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_2/gen_bram[1].bram_inst/mem                                          |           | 1024x8                 |                        |                    |               |                   |           |                    |               |                   |           |
+|  chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_B/mem_2/gen_bram[1].bram_inst/mem_reg                                     | RAMB18E1  |  A:A:128x8             |                        |                    |         POWER |         NO_CHANGE |           |                    |               |                   |           |
++------------------------------------------------------------------------------------------------------------------------------+-----------+------------------------+------------------------+--------------------+---------------+-------------------+-----------+--------------------+---------------+-------------------+-----------+
+
+

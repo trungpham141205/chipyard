@@ -1,0 +1,1206 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date         : Mon Aug  3 23:13:53 2026
+| Host         : trungp1412 running 64-bit Red Hat Enterprise Linux 10.2 (Coughlan)"
+RELEASE_TYPE=stable
+| Command      : report_drc -file /home/trungpham/PROJECT/US/chipyard/RISC-V-Demo/fpga/generated-src/chipyard.fpga.arty100t.Arty100TwoDDRHarness.MyRocketArty32TConfig/obj/report/drc.txt
+| Design       : Arty100TwoDDRHarness
+| Device       : xc7a100tcsg324-1
+| Speed File   : -1
+| Design State : Fully Routed
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: Arty100TwoDDRHarness
+          Floorplan: design_1
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max checks: <unlimited>
+             Checks found: 232
++-----------+----------+------------------------------------------------+--------+
+| Rule      | Severity | Description                                    | Checks |
++-----------+----------+------------------------------------------------+--------+
+| CHECK-3   | Warning  | Report rule limit reached                      | 1      |
+| DPIP-1    | Warning  | Input pipelining                               | 98     |
+| DPOP-1    | Warning  | PREG Output pipelining                         | 3      |
+| DPOP-2    | Warning  | MREG Output pipelining                         | 3      |
+| IOSR-1    | Warning  | IOB set reset sharing                          | 1      |
+| PLIO-6    | Warning  | Placement Constraints Check for IO constraints | 48     |
+| REQP-1617 | Warning  | use_IOB_register                               | 48     |
+| REQP-1840 | Warning  | RAMB18 async control check                     | 20     |
+| RPBF-3    | Warning  | IO port buffering is incomplete                | 10     |
++-----------+----------+------------------------------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+CHECK-3#1 Warning
+Report rule limit reached  
+REQP-1840 rule limit reached: 20 violations have been found.
+Related violations: <none>
+
+DPIP-1#1 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense1/n0/sum_total_reg input chiptop0/system/cnn/impl/cnn/u_dense1/n0/sum_total_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#2 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense1/n0/sum_total_reg input chiptop0/system/cnn/impl/cnn/u_dense1/n0/sum_total_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#3 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense1/n1/sum_total_reg input chiptop0/system/cnn/impl/cnn/u_dense1/n1/sum_total_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#4 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense1/n1/sum_total_reg input chiptop0/system/cnn/impl/cnn/u_dense1/n1/sum_total_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#5 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense1/n2/sum_total_reg input chiptop0/system/cnn/impl/cnn/u_dense1/n2/sum_total_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#6 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense1/n2/sum_total_reg input chiptop0/system/cnn/impl/cnn/u_dense1/n2/sum_total_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#7 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense1/n3/sum_total_reg input chiptop0/system/cnn/impl/cnn/u_dense1/n3/sum_total_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#8 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense1/n3/sum_total_reg input chiptop0/system/cnn/impl/cnn/u_dense1/n3/sum_total_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#9 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense1/n4/sum_total_reg input chiptop0/system/cnn/impl/cnn/u_dense1/n4/sum_total_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#10 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense1/n4/sum_total_reg input chiptop0/system/cnn/impl/cnn/u_dense1/n4/sum_total_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#11 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense1/n5/sum_total_reg input chiptop0/system/cnn/impl/cnn/u_dense1/n5/sum_total_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#12 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense1/n5/sum_total_reg input chiptop0/system/cnn/impl/cnn/u_dense1/n5/sum_total_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#13 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense1/n6/sum_total_reg input chiptop0/system/cnn/impl/cnn/u_dense1/n6/sum_total_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#14 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense1/n6/sum_total_reg input chiptop0/system/cnn/impl/cnn/u_dense1/n6/sum_total_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#15 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense1/n7/sum_total_reg input chiptop0/system/cnn/impl/cnn/u_dense1/n7/sum_total_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#16 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense1/n7/sum_total_reg input chiptop0/system/cnn/impl/cnn/u_dense1/n7/sum_total_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#17 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n0/s2_03_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n0/s2_03_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#18 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n0/s2_03_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n0/s2_03_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#19 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n0/s2_47_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n0/s2_47_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#20 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n0/s2_47_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n0/s2_47_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#21 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n0/s3_total_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n0/s3_total_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#22 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n0/s3_total_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n0/s3_total_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#23 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n1/s2_03_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n1/s2_03_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#24 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n1/s2_03_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n1/s2_03_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#25 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n1/s2_47_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n1/s2_47_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#26 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n1/s2_47_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n1/s2_47_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#27 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n1/s3_total_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n1/s3_total_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#28 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n1/s3_total_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n1/s3_total_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#29 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n2/s2_03_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n2/s2_03_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#30 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n2/s2_03_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n2/s2_03_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#31 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n2/s2_47_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n2/s2_47_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#32 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n2/s2_47_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n2/s2_47_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#33 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n2/s3_total_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n2/s3_total_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#34 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n2/s3_total_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n2/s3_total_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#35 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n3/s2_03_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n3/s2_03_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#36 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n3/s2_03_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n3/s2_03_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#37 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n3/s2_47_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n3/s2_47_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#38 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n3/s2_47_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n3/s2_47_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#39 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n3/s3_total_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n3/s3_total_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#40 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n3/s3_total_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n3/s3_total_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#41 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n4/s2_03_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n4/s2_03_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#42 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n4/s2_03_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n4/s2_03_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#43 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n4/s2_47_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n4/s2_47_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#44 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n4/s2_47_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n4/s2_47_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#45 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n4/s3_total_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n4/s3_total_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#46 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n4/s3_total_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n4/s3_total_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#47 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n5/s2_03_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n5/s2_03_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#48 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n5/s2_03_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n5/s2_03_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#49 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n5/s2_47_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n5/s2_47_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#50 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n5/s2_47_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n5/s2_47_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#51 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n5/s3_total_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n5/s3_total_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#52 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_dense2/n5/s3_total_reg input chiptop0/system/cnn/impl/cnn/u_dense2/n5/s3_total_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#53 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[0] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[0]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#54 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[0] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[0]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#55 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[1] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[1]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#56 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[1] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[1]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#57 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[2] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[2]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#58 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[2] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[2]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#59 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[3] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[3]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#60 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[3] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[3]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#61 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[4] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[4]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#62 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[4] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[4]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#63 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[5] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[5]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#64 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[5] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[5]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#65 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[6] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[6]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#66 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[6] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t2_reg[6]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#67 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t3_reg[0] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t3_reg[0]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#68 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t3_reg[0] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t3_reg[0]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#69 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t3_reg[1] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t3_reg[1]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#70 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t3_reg[1] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t3_reg[1]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#71 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t3_reg[2] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t3_reg[2]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#72 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t3_reg[2] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t3_reg[2]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#73 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t4_0_reg input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t4_0_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#74 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t4_0_reg input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f0_t4_0_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#75 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[0] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[0]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#76 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[0] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[0]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#77 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[1] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[1]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#78 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[1] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[1]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#79 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[2] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[2]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#80 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[2] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[2]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#81 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[3] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[3]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#82 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[3] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[3]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#83 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[4] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[4]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#84 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[4] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[4]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#85 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[5] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[5]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#86 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[5] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[5]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#87 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[6] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[6]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#88 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[6] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t2_reg[6]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#89 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t3_reg[0] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t3_reg[0]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#90 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t3_reg[0] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t3_reg[0]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#91 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t3_reg[1] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t3_reg[1]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#92 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t3_reg[1] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t3_reg[1]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#93 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t3_reg[2] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t3_reg[2]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#94 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t3_reg[2] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t3_reg[2]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#95 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t4_0_reg input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t4_0_reg/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#96 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t4_0_reg input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f1_t4_0_reg/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#97 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f2_t2_reg[0] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f2_t2_reg[0]/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#98 Warning
+Input pipelining  
+DSP chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f2_t2_reg[0] input chiptop0/system/cnn/impl/cnn/u_layer_reuse/u_conv2/f2_t2_reg[0]/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPOP-1#1 Warning
+PREG Output pipelining  
+DSP chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0 output chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#2 Warning
+PREG Output pipelining  
+DSP chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0__0 output chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0__0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#3 Warning
+PREG Output pipelining  
+DSP chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0__1 output chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0__1/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-2#1 Warning
+MREG Output pipelining  
+DSP chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0 multiplier stage chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#2 Warning
+MREG Output pipelining  
+DSP chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0__0 multiplier stage chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0__0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#3 Warning
+MREG Output pipelining  
+DSP chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0__1 multiplier stage chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0__1/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+IOSR-1#1 Warning
+IOB set reset sharing  
+IO jtag_jtag_TDI connects to flops which have these chiptop0/system/dtm/tapIO_controllerInternal/stateMachine/currState_reg[2]_0
+chiptop0/system/dtm/tapIO_controllerInternal/stateMachine/io_chainIn_capture012_out set/reset signals.  For optimal IOB flop packing there should be only one set/reset signal coming into the IOB.
+Related violations: <none>
+
+PLIO-6#1 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[0]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#2 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[10]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#3 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[11]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#4 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[12]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#5 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[13]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#6 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[14]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#7 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[15]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#8 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[16]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#9 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[17]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#10 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[18]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#11 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[19]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#12 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[1]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#13 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[20]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#14 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[21]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#15 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[22]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#16 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[23]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#17 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[2]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#18 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[3]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#19 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[4]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#20 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[5]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#21 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[6]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#22 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[7]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#23 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[8]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#24 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[9]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#25 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[0]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#26 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[10]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#27 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[11]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#28 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[12]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#29 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[13]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#30 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[14]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#31 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[15]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#32 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[16]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#33 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[17]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#34 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[18]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#35 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[19]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#36 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[1]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#37 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[20]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#38 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[21]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#39 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[22]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#40 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[23]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#41 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[2]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#42 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[3]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#43 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[4]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#44 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[5]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#45 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[6]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#46 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[7]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#47 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[8]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#48 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[9]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+REQP-1617#1 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[0] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#2 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[10] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#3 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[11] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#4 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[12] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#5 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[13] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#6 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[14] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#7 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[15] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#8 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[16] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#9 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[17] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#10 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[18] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#11 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[19] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#12 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[1] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#13 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[20] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#14 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[21] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#15 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[22] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#16 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[23] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#17 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[2] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#18 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[3] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#19 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[4] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#20 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[5] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#21 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[6] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#22 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[7] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#23 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[8] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#24 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[9] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#25 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[0] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#26 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[10] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#27 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[11] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#28 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[12] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#29 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[13] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#30 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[14] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#31 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[15] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#32 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[16] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#33 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[17] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#34 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[18] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#35 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[19] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#36 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[1] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#37 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[20] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#38 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[21] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#39 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[22] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#40 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[23] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#41 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[2] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#42 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[3] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#43 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[4] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#44 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[5] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#45 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[6] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#46 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[7] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#47 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[8] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#48 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[9] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1840#1 Warning
+RAMB18 async control check  
+The RAMB18E1 chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg has an input control pin chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg/ADDRARDADDR[10] (net: chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/ADR[6]) which is driven by a register (chiptop0/system/prci_ctrl_domain/resetSynchronizer/x1_member_allClocks_uncore_reset_catcher/io_sync_reset_chain/output_chain/sync_0_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1840#2 Warning
+RAMB18 async control check  
+The RAMB18E1 chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg has an input control pin chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg/ADDRARDADDR[4] (net: chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/ADR[0]) which is driven by a register (chiptop0/system/prci_ctrl_domain/resetSynchronizer/x1_member_allClocks_uncore_reset_catcher/io_sync_reset_chain/output_chain/sync_0_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1840#3 Warning
+RAMB18 async control check  
+The RAMB18E1 chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg has an input control pin chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg/ADDRARDADDR[5] (net: chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/ADR[1]) which is driven by a register (chiptop0/system/prci_ctrl_domain/resetSynchronizer/x1_member_allClocks_uncore_reset_catcher/io_sync_reset_chain/output_chain/sync_0_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1840#4 Warning
+RAMB18 async control check  
+The RAMB18E1 chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg has an input control pin chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg/ADDRARDADDR[6] (net: chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/ADR[2]) which is driven by a register (chiptop0/system/prci_ctrl_domain/resetSynchronizer/x1_member_allClocks_uncore_reset_catcher/io_sync_reset_chain/output_chain/sync_0_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1840#5 Warning
+RAMB18 async control check  
+The RAMB18E1 chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg has an input control pin chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg/ADDRARDADDR[7] (net: chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/ADR[3]) which is driven by a register (chiptop0/system/prci_ctrl_domain/resetSynchronizer/x1_member_allClocks_uncore_reset_catcher/io_sync_reset_chain/output_chain/sync_0_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1840#6 Warning
+RAMB18 async control check  
+The RAMB18E1 chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg has an input control pin chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg/ADDRARDADDR[8] (net: chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/ADR[4]) which is driven by a register (chiptop0/system/prci_ctrl_domain/resetSynchronizer/x1_member_allClocks_uncore_reset_catcher/io_sync_reset_chain/output_chain/sync_0_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1840#7 Warning
+RAMB18 async control check  
+The RAMB18E1 chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg has an input control pin chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg/ADDRARDADDR[9] (net: chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/ADR[5]) which is driven by a register (chiptop0/system/prci_ctrl_domain/resetSynchronizer/x1_member_allClocks_uncore_reset_catcher/io_sync_reset_chain/output_chain/sync_0_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1840#8 Warning
+RAMB18 async control check  
+The RAMB18E1 chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg has an input control pin chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg/WEA[0] (net: chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/WEA[0]) which is driven by a register (chiptop0/system/cnn/impl/cnn/u_layer0/u_pool0/valid_out_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1840#9 Warning
+RAMB18 async control check  
+The RAMB18E1 chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg has an input control pin chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg/WEA[0] (net: chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/WEA[0]) which is driven by a register (chiptop0/system/prci_ctrl_domain/resetSynchronizer/x1_member_allClocks_uncore_reset_catcher/io_sync_reset_chain/output_chain/sync_0_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1840#10 Warning
+RAMB18 async control check  
+The RAMB18E1 chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg has an input control pin chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg/WEA[1] (net: chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/WEA[0]) which is driven by a register (chiptop0/system/cnn/impl/cnn/u_layer0/u_pool0/valid_out_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1840#11 Warning
+RAMB18 async control check  
+The RAMB18E1 chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg has an input control pin chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/mem_reg/WEA[1] (net: chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[0].bram_inst/WEA[0]) which is driven by a register (chiptop0/system/prci_ctrl_domain/resetSynchronizer/x1_member_allClocks_uncore_reset_catcher/io_sync_reset_chain/output_chain/sync_0_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1840#12 Warning
+RAMB18 async control check  
+The RAMB18E1 chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem_reg has an input control pin chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem_reg/ADDRARDADDR[10] (net: chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/ADR[6]) which is driven by a register (chiptop0/system/prci_ctrl_domain/resetSynchronizer/x1_member_allClocks_uncore_reset_catcher/io_sync_reset_chain/output_chain/sync_0_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1840#13 Warning
+RAMB18 async control check  
+The RAMB18E1 chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem_reg has an input control pin chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem_reg/ADDRARDADDR[4] (net: chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/ADR[0]) which is driven by a register (chiptop0/system/prci_ctrl_domain/resetSynchronizer/x1_member_allClocks_uncore_reset_catcher/io_sync_reset_chain/output_chain/sync_0_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1840#14 Warning
+RAMB18 async control check  
+The RAMB18E1 chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem_reg has an input control pin chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem_reg/ADDRARDADDR[5] (net: chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/ADR[1]) which is driven by a register (chiptop0/system/prci_ctrl_domain/resetSynchronizer/x1_member_allClocks_uncore_reset_catcher/io_sync_reset_chain/output_chain/sync_0_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1840#15 Warning
+RAMB18 async control check  
+The RAMB18E1 chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem_reg has an input control pin chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem_reg/ADDRARDADDR[6] (net: chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/ADR[2]) which is driven by a register (chiptop0/system/prci_ctrl_domain/resetSynchronizer/x1_member_allClocks_uncore_reset_catcher/io_sync_reset_chain/output_chain/sync_0_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1840#16 Warning
+RAMB18 async control check  
+The RAMB18E1 chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem_reg has an input control pin chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem_reg/ADDRARDADDR[7] (net: chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/ADR[3]) which is driven by a register (chiptop0/system/prci_ctrl_domain/resetSynchronizer/x1_member_allClocks_uncore_reset_catcher/io_sync_reset_chain/output_chain/sync_0_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1840#17 Warning
+RAMB18 async control check  
+The RAMB18E1 chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem_reg has an input control pin chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem_reg/ADDRARDADDR[8] (net: chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/ADR[4]) which is driven by a register (chiptop0/system/prci_ctrl_domain/resetSynchronizer/x1_member_allClocks_uncore_reset_catcher/io_sync_reset_chain/output_chain/sync_0_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1840#18 Warning
+RAMB18 async control check  
+The RAMB18E1 chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem_reg has an input control pin chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem_reg/ADDRARDADDR[9] (net: chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/ADR[5]) which is driven by a register (chiptop0/system/prci_ctrl_domain/resetSynchronizer/x1_member_allClocks_uncore_reset_catcher/io_sync_reset_chain/output_chain/sync_0_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1840#19 Warning
+RAMB18 async control check  
+The RAMB18E1 chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem_reg has an input control pin chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem_reg/WEA[1] (net: chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/WEA[0]) which is driven by a register (chiptop0/system/cnn/impl/cnn/u_layer0/u_pool0/valid_out_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+REQP-1840#20 Warning
+RAMB18 async control check  
+The RAMB18E1 chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem_reg has an input control pin chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/mem_reg/WEA[1] (net: chiptop0/system/cnn/impl/cnn/u_pingpong/mem_group_A/mem_0/gen_bram[1].bram_inst/WEA[0]) which is driven by a register (chiptop0/system/prci_ctrl_domain/resetSynchronizer/x1_member_allClocks_uncore_reset_catcher/io_sync_reset_chain/output_chain/sync_0_reg) that has an active asychronous set or reset. This may cause corruption of the memory contents and/or read values when the set/reset is asserted and is not analyzed by the default static timing analysis. It is suggested to eliminate the use of a set/reset to registers driving this RAMB pin or else use a synchronous reset in which the assertion of the reset is timed by default.
+Related violations: <none>
+
+RPBF-3#1 Warning
+IO port buffering is incomplete  
+Device port jtag_jtag_TCK expects both input and output buffering but the buffers are incomplete.
+Related violations: <none>
+
+RPBF-3#2 Warning
+IO port buffering is incomplete  
+Device port jtag_jtag_TDI expects both input and output buffering but the buffers are incomplete.
+Related violations: <none>
+
+RPBF-3#3 Warning
+IO port buffering is incomplete  
+Device port jtag_jtag_TDO expects both input and output buffering but the buffers are incomplete.
+Related violations: <none>
+
+RPBF-3#4 Warning
+IO port buffering is incomplete  
+Device port jtag_jtag_TMS expects both input and output buffering but the buffers are incomplete.
+Related violations: <none>
+
+RPBF-3#5 Warning
+IO port buffering is incomplete  
+Device port sdio_spi_clk expects both input and output buffering but the buffers are incomplete.
+Related violations: <none>
+
+RPBF-3#6 Warning
+IO port buffering is incomplete  
+Device port sdio_spi_cs expects both input and output buffering but the buffers are incomplete.
+Related violations: <none>
+
+RPBF-3#7 Warning
+IO port buffering is incomplete  
+Device port sdio_spi_dat_0 expects both input and output buffering but the buffers are incomplete.
+Related violations: <none>
+
+RPBF-3#8 Warning
+IO port buffering is incomplete  
+Device port sdio_spi_dat_3 expects both input and output buffering but the buffers are incomplete.
+Related violations: <none>
+
+RPBF-3#9 Warning
+IO port buffering is incomplete  
+Device port uart_rxd expects both input and output buffering but the buffers are incomplete.
+Related violations: <none>
+
+RPBF-3#10 Warning
+IO port buffering is incomplete  
+Device port uart_txd expects both input and output buffering but the buffers are incomplete.
+Related violations: <none>
+
+

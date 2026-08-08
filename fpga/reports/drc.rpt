@@ -1,0 +1,618 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date         : Thu Jul 30 21:23:42 2026
+| Host         : trungp1412 running 64-bit Red Hat Enterprise Linux 10.2 (Coughlan)"
+RELEASE_TYPE=stable
+| Command      : report_drc -file /home/trungpham/PROJECT/US/chipyard/RISC-V-Demo/fpga/reports/drc.rpt
+| Design       : Arty35TwoDDRHarness
+| Device       : xc7a100tcsg324-1
+| Speed File   : -1
+| Design State : Fully Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: checkpoint_post_route
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max checks: <unlimited>
+             Checks found: 115
++-----------+----------+------------------------------------------------+--------+
+| Rule      | Severity | Description                                    | Checks |
++-----------+----------+------------------------------------------------+--------+
+| DPOP-1    | Warning  | PREG Output pipelining                         | 4      |
+| DPOP-2    | Warning  | MREG Output pipelining                         | 4      |
+| IOSR-1    | Warning  | IOB set reset sharing                          | 1      |
+| PLIO-6    | Warning  | Placement Constraints Check for IO constraints | 48     |
+| REQP-1617 | Warning  | use_IOB_register                               | 48     |
+| RPBF-3    | Warning  | IO port buffering is incomplete                | 10     |
++-----------+----------+------------------------------------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+DPOP-1#1 Warning
+PREG Output pipelining  
+DSP chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0 output chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#2 Warning
+PREG Output pipelining  
+DSP chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0__0 output chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0__0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#3 Warning
+PREG Output pipelining  
+DSP chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0__1 output chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0__1/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#4 Warning
+PREG Output pipelining  
+DSP chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0__2 output chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0__2/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-2#1 Warning
+MREG Output pipelining  
+DSP chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0 multiplier stage chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#2 Warning
+MREG Output pipelining  
+DSP chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0__0 multiplier stage chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0__0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#3 Warning
+MREG Output pipelining  
+DSP chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0__1 multiplier stage chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0__1/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#4 Warning
+MREG Output pipelining  
+DSP chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0__2 multiplier stage chiptop0/system/tile_prci_domain/tile_reset_domain_tile/core/div/_GEN0__2/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+IOSR-1#1 Warning
+IOB set reset sharing  
+IO jtag_jtag_TDI connects to flops which have these chiptop0/system/dtm/tapIO_controllerInternal/stateMachine/currState_reg[3]_1
+chiptop0/system/dtm/tapIO_controllerInternal/stateMachine/io_chainIn_capture012_out set/reset signals.  For optimal IOB flop packing there should be only one set/reset signal coming into the IOB.
+Related violations: <none>
+
+PLIO-6#1 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[0]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#2 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[10]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#3 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[11]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#4 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[12]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#5 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[13]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#6 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[14]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#7 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[15]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#8 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[16]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#9 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[17]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#10 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[18]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#11 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[19]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#12 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[1]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#13 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[20]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#14 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[21]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#15 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[22]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#16 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[23]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#17 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[2]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#18 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[3]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#19 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[4]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#20 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[5]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#21 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[6]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#22 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[7]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#23 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[8]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#24 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[9]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#25 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[0]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#26 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[10]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#27 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[11]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#28 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[12]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#29 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[13]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#30 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[14]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#31 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[15]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#32 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[16]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#33 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[17]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#34 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[18]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#35 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[19]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#36 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[1]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#37 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[20]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#38 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[21]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#39 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[22]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#40 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[23]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#41 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[2]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#42 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[3]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#43 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[4]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#44 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[5]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#45 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[6]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#46 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[7]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#47 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[8]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+PLIO-6#48 Warning
+Placement Constraints Check for IO constraints  
+Invalid constraint on register chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[9]. It has the property IOB=TRUE, but it is not driving or driven by any IO element.
+Related violations: <none>
+
+REQP-1617#1 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[0] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#2 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[10] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#3 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[11] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#4 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[12] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#5 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[13] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#6 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[14] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#7 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[15] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#8 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[16] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#9 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[17] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#10 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[18] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#11 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[19] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#12 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[1] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#13 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[20] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#14 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[21] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#15 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[22] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#16 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[23] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#17 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[2] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#18 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[3] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#19 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[4] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#20 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[5] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#21 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[6] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#22 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[7] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#23 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[8] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#24 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/portReg_reg[9] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#25 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[0] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#26 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[10] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#27 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[11] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#28 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[12] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#29 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[13] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#30 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[14] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#31 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[15] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#32 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[16] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#33 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[17] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#34 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[18] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#35 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[19] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#36 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[1] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#37 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[20] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#38 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[21] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#39 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[22] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#40 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[23] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#41 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[2] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#42 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[3] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#43 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[4] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#44 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[5] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#45 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[6] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#46 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[7] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#47 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[8] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+REQP-1617#48 Warning
+use_IOB_register  
+The FDRE cell chiptop0/system/gpioClockDomainWrapper/gpio_0/xorReg_reg[9] has IOB set to TRUE, but does not connect directly to an IO cell. Remove the constraint or ensure the FDRE is properly connected to an IO.
+Related violations: <none>
+
+RPBF-3#1 Warning
+IO port buffering is incomplete  
+Device port jtag_jtag_TCK expects both input and output buffering but the buffers are incomplete.
+Related violations: <none>
+
+RPBF-3#2 Warning
+IO port buffering is incomplete  
+Device port jtag_jtag_TDI expects both input and output buffering but the buffers are incomplete.
+Related violations: <none>
+
+RPBF-3#3 Warning
+IO port buffering is incomplete  
+Device port jtag_jtag_TDO expects both input and output buffering but the buffers are incomplete.
+Related violations: <none>
+
+RPBF-3#4 Warning
+IO port buffering is incomplete  
+Device port jtag_jtag_TMS expects both input and output buffering but the buffers are incomplete.
+Related violations: <none>
+
+RPBF-3#5 Warning
+IO port buffering is incomplete  
+Device port sdio_spi_clk expects both input and output buffering but the buffers are incomplete.
+Related violations: <none>
+
+RPBF-3#6 Warning
+IO port buffering is incomplete  
+Device port sdio_spi_cs expects both input and output buffering but the buffers are incomplete.
+Related violations: <none>
+
+RPBF-3#7 Warning
+IO port buffering is incomplete  
+Device port sdio_spi_dat_0 expects both input and output buffering but the buffers are incomplete.
+Related violations: <none>
+
+RPBF-3#8 Warning
+IO port buffering is incomplete  
+Device port sdio_spi_dat_3 expects both input and output buffering but the buffers are incomplete.
+Related violations: <none>
+
+RPBF-3#9 Warning
+IO port buffering is incomplete  
+Device port uart_rxd expects both input and output buffering but the buffers are incomplete.
+Related violations: <none>
+
+RPBF-3#10 Warning
+IO port buffering is incomplete  
+Device port uart_txd expects both input and output buffering but the buffers are incomplete.
+Related violations: <none>
+
+
